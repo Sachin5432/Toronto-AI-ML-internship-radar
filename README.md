@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 28 November, 08:07 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Saturday 28 November, 15:58 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 5 AI/ML matches
 
@@ -88,11 +88,11 @@ _Updated Saturday 28 November, 08:07 Toronto &middot; 11/13 sources healthy &mid
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 213 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 208 | ok |
 | Cohere \[ashby\] | 121 | ok |
 | Faire \[greenhouse\] | 71 | ok |
 | New-Grad-Positions \[tracker\] | 3169 | ok |
-| Summer2027-Internships \[tracker\] | 5310 | ok |
+| Summer2027-Internships \[tracker\] | 5305 | ok |
 | Tenstorrent \[greenhouse\] | 153 | ok |
 | Waabi \[lever\] | 80 | ok |
 | Wealthsimple \[ashby\] | 36 | ok |
