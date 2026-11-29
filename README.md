@@ -32,12 +32,13 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 29 November, 05:31 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Sunday 29 November, 14:20 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 5 AI/ML matches
+### Strict &middot; 6 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Data Science Intern, Winter](https://go.vansh.nyc/1M8) | Wyvern | Remote, Canada | 3 days ago |
 | [Engineering AI Development Intern, Summer](https://go.vansh.nyc/1Jn) | Celestica | Toronto, Canada | 4 days ago |
 | [Data Engineer Intern, Enterprise Analytics, Summer](https://go.vansh.nyc/1Jd) | Saputo | Mississauga, Canada | 4 days ago |
 | [Data Engineering Intern, Winter](https://go.vansh.nyc/1IL) | Super | Toronto, Canada | 5 days ago |
@@ -89,10 +90,10 @@ _Updated Sunday 29 November, 05:31 Toronto &middot; 11/13 sources healthy &middo
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 208 | ok |
-| Cohere \[ashby\] | 121 | ok |
+| Cohere \[ashby\] | 122 | ok |
 | Faire \[greenhouse\] | 71 | ok |
 | New-Grad-Positions \[tracker\] | 3166 | ok |
-| Summer2027-Internships \[tracker\] | 5304 | ok |
+| Summer2027-Internships \[tracker\] | 5302 | ok |
 | Tenstorrent \[greenhouse\] | 153 | ok |
 | Waabi \[lever\] | 80 | ok |
 | Wealthsimple \[ashby\] | 36 | ok |
