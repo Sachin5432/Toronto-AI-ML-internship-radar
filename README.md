@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 29 November, 14:20 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Sunday 29 November, 20:57 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 6 AI/ML matches
+### Strict &middot; 5 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -43,9 +43,8 @@ _Updated Sunday 29 November, 14:20 Toronto &middot; 11/13 sources healthy &middo
 | [Data Engineer Intern, Enterprise Analytics, Summer](https://go.vansh.nyc/1Jd) | Saputo | Mississauga, Canada | 4 days ago |
 | [Data Engineering Intern, Winter](https://go.vansh.nyc/1IL) | Super | Toronto, Canada | 5 days ago |
 | [AI Software Development Engineer Intern, Summer](https://go.vansh.nyc/1Ih) | Altera | Toronto, Canada | 5 days ago |
-| [AI Specialist Intern, N/A](https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300) | iA Financial Group | Toronto, ON, Canada | 7 days ago |
 
-### Loose &middot; 32 to review
+### Loose &middot; 29 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -78,9 +77,6 @@ _Updated Sunday 29 November, 14:20 Toronto &middot; 11/13 sources healthy &middo
 | [Embedded Software Developer New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Ciena | Ottawa, ON, Canada | 6 days ago |
 | [Embedded Software Engineer New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175) | Ciena | Ottawa, ON, Canada | 6 days ago |
 | [Software Development Intern, Winter](https://go.vansh.nyc/1Hf) | Canadian Tire Corporation, Limited | Toronto, Canada | 6 days ago |
-| [Software Development Student Intern, Winter 2027](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222) | Canadian Tire | Toronto, ON, Canada | 7 days ago |
-| [Software Developer Intern, N/A](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2) | SOTI | Mississauga, ON, Canada | 7 days ago |
-| [Analog Design Intern, Fall 2027, Summer 2028](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621) | Marvell | Ottawa, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -89,16 +85,16 @@ _Updated Sunday 29 November, 14:20 Toronto &middot; 11/13 sources healthy &middo
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 208 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 205 | ok |
 | Cohere \[ashby\] | 122 | ok |
 | Faire \[greenhouse\] | 71 | ok |
-| New-Grad-Positions \[tracker\] | 3166 | ok |
-| Summer2027-Internships \[tracker\] | 5302 | ok |
+| New-Grad-Positions \[tracker\] | 3165 | ok |
+| Summer2027-Internships \[tracker\] | 5296 | ok |
 | Tenstorrent \[greenhouse\] | 153 | ok |
 | Waabi \[lever\] | 80 | ok |
 | Wealthsimple \[ashby\] | 36 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2488 | ok |
+| vansh-Summer2027 \[tracker\] | 2487 | ok |
 
 <!-- radar:listings:end -->
 
