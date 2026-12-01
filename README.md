@@ -32,64 +32,58 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Monday 30 November, 21:21 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Tuesday 01 December, 16:18 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 7 AI/ML matches
-
-| Role | Company | Location | Posted |
-|---|---|---|---|
-| [AI Builder Co-op, Summer](https://go.vansh.nyc/1MQ) | KPMG | Montreal, Canada, Toronto, Canada, Calgary, Canada, Vancouver, Canada | **Today** |
-| [Data Science Analyst Co-op, Audit AI &amp; Analytics, Summer](https://go.vansh.nyc/1N4) | Bank of Montreal | Toronto, Canada | Yesterday |
-| [Data Science Intern, Winter](https://go.vansh.nyc/1M8) | Wyvern | Remote, Canada | 4 days ago |
-| [Engineering AI Development Intern, Summer](https://go.vansh.nyc/1Jn) | Celestica | Toronto, Canada | 5 days ago |
-| [Data Engineer Intern, Enterprise Analytics, Summer](https://go.vansh.nyc/1Jd) | Saputo | Mississauga, Canada | 5 days ago |
-| [Data Engineering Intern, Winter](https://go.vansh.nyc/1IL) | Super | Toronto, Canada | 6 days ago |
-| [AI Software Development Engineer Intern, Summer](https://go.vansh.nyc/1Ih) | Altera | Toronto, Canada | 6 days ago |
-
-### Loose &middot; 40 to review
+### Strict &middot; 6 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
-| [Embedded Software Engineering Intern - Interim Engineering Intern - Systems, Summer 2027](https://qualcomm.eightfold.ai/careers/job/446722433802) | Qualcomm | Markham, ON, Canada | **Today** |
-| [Embedded Software Engineering Intern, Systems, Summer](https://go.vansh.nyc/1MT) | Qualcomm | Markham, Canada | **Today** |
-| [AI Builder Intern/Co-op, Summer 2027](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) | KPMG | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | **Today** |
-| [Database Analyst Co-op, Summer](https://go.vansh.nyc/1Mw) | BMO | Toronto, Canada | **Today** |
-| [Software Developer Co-op, Summer](https://go.vansh.nyc/1Mv) | BMO | Toronto, Canada | **Today** |
-| [Valuation Product Controls Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Information Governance Specialist Student Intern, Winter 2027](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712) | OLG | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | Yesterday |
-| [Model Correlation &amp; SI Intern Co-op, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159) | Marvell | Ottawa, ON, Canada | Yesterday |
-| [Data Analyst Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Data Science Analyst Co-op Intern - Audit AI &amp; Analytics, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Associate Delivery Consultant Intern, AIML, AWS Professional Services, Summer](https://go.vansh.nyc/1M0) | Amazon | Toronto, Canada | 3 days ago |
-| [Developer Co-op, Winter 2027](https://carfaxcanada.bamboohr.com/careers/84/) | CARFAX Canada | London, ON, Canada | 3 days ago |
-| [Developer Co-op, Winter](https://go.vansh.nyc/1Ly) | CARFAX Canada | London, Canada | 3 days ago |
-| [Analytics &amp; Intelligence Co-op, Summer 2027](https://intercept.bamboohr.com/careers/50/) | Intercept | Toronto, ON, Canada | 3 days ago |
-| [Product Co-op, Summer 2027](https://intercept.bamboohr.com/careers/48/) | Intercept | Toronto, ON, Canada | 3 days ago |
-| [Solutions Engineer Co-op, Summer 2027](https://intercept.bamboohr.com/careers/49/) | Intercept | Toronto, ON, Canada | 3 days ago |
-| [Full Stack Software Developer Intern, Winter](https://go.vansh.nyc/1Lv) | The Home Depot | Canada | 3 days ago |
-| [Technical-Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/19725) | Synopsys | Mississauga, ON, Canada | 4 days ago |
-| [Automation Engineer – Global Technical Support Intern, Winter 2027](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) | Ciena | Ottawa, ON, Canada | 4 days ago |
-| [Business Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) | Bank of Montreal | Toronto, ON, Canada | 4 days ago |
-| [Agile Center of Excellence Co-op Intern - 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) | Bank of Montreal | Toronto, ON, Canada | 4 days ago |
-| [Product Associate Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | Bank of Montreal | Toronto, ON, Canada | 4 days ago |
-| [Software Engineer New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171) | Ciena | Ottawa, ON, Canada | 4 days ago |
-| [Systems Integration Specialist New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Systems-Integration-Specialist---New-Grad_R032209) | Ciena | Ottawa, ON, Canada | 4 days ago |
-| [Automation Engineer Intern, Global Technical Support, Winter](https://go.vansh.nyc/1LK) | Ciena | Ottawa, Canada | 4 days ago |
-| [Data Analyst Intern, Winter 2027](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | TMX Group | Toronto, ON, Canada | 5 days ago |
-| [Data Analyst Intern, Winter](https://go.vansh.nyc/1LJ) | TMX Group | Toronto, Canada | 5 days ago |
-| [Technical Art Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004) | Zynga | Toronto, ON, Canada | 5 days ago |
-| [Product Management Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004) | Zynga | Toronto, ON, Canada | 5 days ago |
-| [Product Management Intern, Summer](https://go.vansh.nyc/1N9) | Zynga | Toronto, Canada | 5 days ago |
-| [Product Manager Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004) | Zynga | Toronto, ON, Canada | 5 days ago |
-| [Software Engineering Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004) | Zynga | Toronto, ON, Canada | 5 days ago |
-| [Software Engineering Intern, Summer](https://go.vansh.nyc/1N8) | Zynga | Toronto, Canada | 5 days ago |
-| [Software Intern, Winter](https://go.vansh.nyc/1Kd) | ABB | Dorval, Canada | 5 days ago |
-| [Engineering Data Analytics Intern, Summer](https://go.vansh.nyc/1Jm) | Celestica | Toronto, Canada | 5 days ago |
-| [Data and Business Intelligence Analyst Intern, Winter](https://go.vansh.nyc/1Ia) | Hitachi | Toronto, Canada | 6 days ago |
-| [Junior Risk Analyst Intern, N/A](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) | KPMG | Toronto, ON, Canada, Victoria, BC, Canada, Saskatoon, SK, Canada, Calgary, AB, Canada, Vaughan, ON, Canada, Hamilton, ON, Canada, Edmonton, AB, Canada, St. John's, NL, Canada, Regina, SK, Canada, London, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Prince George, BC, Canada, Fredericton, NB, Canada | 6 days ago |
-| [Software Engineer Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004) | Zynga | Toronto, ON, Canada | 6 days ago |
-| [Software Engineer Intern, Summer](https://go.vansh.nyc/1N7) | Zynga | Toronto, Canada | 6 days ago |
-| [Embedded Solutions Intern, Summer](https://go.vansh.nyc/1Ii) | Altera | Toronto, Canada | 6 days ago |
+| [AI Builder Co-op, Summer](https://go.vansh.nyc/1MQ) | KPMG | Montreal, Canada, Toronto, Canada, Calgary, Canada, Vancouver, Canada | Yesterday |
+| [Data Science Analyst Co-op, Audit AI &amp; Analytics, Summer](https://go.vansh.nyc/1N4) | Bank of Montreal | Toronto, Canada | 2 days ago |
+| [Data Science Intern, Winter](https://go.vansh.nyc/1M8) | Wyvern | Remote, Canada | 5 days ago |
+| [Engineering AI Development Intern, Summer](https://go.vansh.nyc/1Jn) | Celestica | Toronto, Canada | 6 days ago |
+| [Data Engineer Intern, Enterprise Analytics, Summer](https://go.vansh.nyc/1Jd) | Saputo | Mississauga, Canada | 6 days ago |
+| [Data Engineering Intern, Winter](https://go.vansh.nyc/1IL) | Super | Toronto, Canada | 7 days ago |
+
+### Loose &middot; 35 to review
+
+| Role | Company | Location | Posted |
+|---|---|---|---|
+| [Embedded Software Engineering Intern - Interim Engineering Intern - Systems, Summer 2027](https://qualcomm.eightfold.ai/careers/job/446722433802) | Qualcomm | Markham, ON, Canada | Yesterday |
+| [Embedded Software Engineering Intern, Systems, Summer](https://go.vansh.nyc/1MT) | Qualcomm | Markham, Canada | Yesterday |
+| [AI Builder Intern/Co-op, Summer 2027](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) | KPMG | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | Yesterday |
+| [Database Analyst Co-op, Summer](https://go.vansh.nyc/1Mw) | BMO | Toronto, Canada | Yesterday |
+| [Software Developer Co-op, Summer](https://go.vansh.nyc/1Mv) | BMO | Toronto, Canada | Yesterday |
+| [Valuation Product Controls Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Information Governance Specialist Student Intern, Winter 2027](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712) | OLG | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | 2 days ago |
+| [Model Correlation &amp; SI Intern Co-op, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159) | Marvell | Ottawa, ON, Canada | 2 days ago |
+| [Data Analyst Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Data Science Analyst Co-op Intern - Audit AI &amp; Analytics, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Associate Delivery Consultant Intern, AIML, AWS Professional Services, Summer](https://go.vansh.nyc/1M0) | Amazon | Toronto, Canada | 4 days ago |
+| [Developer Co-op, Winter 2027](https://carfaxcanada.bamboohr.com/careers/84/) | CARFAX Canada | London, ON, Canada | 4 days ago |
+| [Developer Co-op, Winter](https://go.vansh.nyc/1Ly) | CARFAX Canada | London, Canada | 4 days ago |
+| [Analytics &amp; Intelligence Co-op, Summer 2027](https://intercept.bamboohr.com/careers/50/) | Intercept | Toronto, ON, Canada | 4 days ago |
+| [Product Co-op, Summer 2027](https://intercept.bamboohr.com/careers/48/) | Intercept | Toronto, ON, Canada | 4 days ago |
+| [Solutions Engineer Co-op, Summer 2027](https://intercept.bamboohr.com/careers/49/) | Intercept | Toronto, ON, Canada | 4 days ago |
+| [Full Stack Software Developer Intern, Winter](https://go.vansh.nyc/1Lv) | The Home Depot | Canada | 4 days ago |
+| [Technical-Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/19725) | Synopsys | Mississauga, ON, Canada | 5 days ago |
+| [Automation Engineer – Global Technical Support Intern, Winter 2027](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) | Ciena | Ottawa, ON, Canada | 5 days ago |
+| [Business Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) | Bank of Montreal | Toronto, ON, Canada | 5 days ago |
+| [Agile Center of Excellence Co-op Intern - 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) | Bank of Montreal | Toronto, ON, Canada | 5 days ago |
+| [Product Associate Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | Bank of Montreal | Toronto, ON, Canada | 5 days ago |
+| [Software Engineer New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171) | Ciena | Ottawa, ON, Canada | 5 days ago |
+| [Systems Integration Specialist New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Systems-Integration-Specialist---New-Grad_R032209) | Ciena | Ottawa, ON, Canada | 5 days ago |
+| [Automation Engineer Intern, Global Technical Support, Winter](https://go.vansh.nyc/1LK) | Ciena | Ottawa, Canada | 5 days ago |
+| [Data Analyst Intern, Winter 2027](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | TMX Group | Toronto, ON, Canada | 6 days ago |
+| [Data Analyst Intern, Winter](https://go.vansh.nyc/1LJ) | TMX Group | Toronto, Canada | 6 days ago |
+| [Technical Art Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004) | Zynga | Toronto, ON, Canada | 6 days ago |
+| [Product Management Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004) | Zynga | Toronto, ON, Canada | 6 days ago |
+| [Product Management Intern, Summer](https://go.vansh.nyc/1N9) | Zynga | Toronto, Canada | 6 days ago |
+| [Product Manager Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004) | Zynga | Toronto, ON, Canada | 6 days ago |
+| [Software Engineering Intern, N/A](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004) | Zynga | Toronto, ON, Canada | 6 days ago |
+| [Software Engineering Intern, Summer](https://go.vansh.nyc/1N8) | Zynga | Toronto, Canada | 6 days ago |
+| [Software Intern, Winter](https://go.vansh.nyc/1Kd) | ABB | Dorval, Canada | 6 days ago |
+| [Engineering Data Analytics Intern, Summer](https://go.vansh.nyc/1Jm) | Celestica | Toronto, Canada | 6 days ago |
 
 ### Sources
 
@@ -98,16 +92,16 @@ _Updated Monday 30 November, 21:21 Toronto &middot; 11/13 sources healthy &middo
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 225 | ok |
-| Cohere \[ashby\] | 118 | ok |
-| Faire \[greenhouse\] | 73 | ok |
-| New-Grad-Positions \[tracker\] | 3120 | ok |
-| Summer2027-Internships \[tracker\] | 5247 | ok |
-| Tenstorrent \[greenhouse\] | 148 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 216 | ok |
+| Cohere \[ashby\] | 119 | ok |
+| Faire \[greenhouse\] | 74 | ok |
+| New-Grad-Positions \[tracker\] | 3086 | ok |
+| Summer2027-Internships \[tracker\] | 5103 | ok |
+| Tenstorrent \[greenhouse\] | 144 | ok |
 | Waabi \[lever\] | 79 | ok |
-| Wealthsimple \[ashby\] | 35 | ok |
+| Wealthsimple \[ashby\] | 33 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2461 | ok |
+| vansh-Summer2027 \[tracker\] | 2424 | ok |
 
 <!-- radar:listings:end -->
 
