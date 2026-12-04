@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 04 December, 05:17 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 04 December, 14:15 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 12 AI/ML matches
 
@@ -51,10 +51,11 @@ _Updated Friday 04 December, 05:17 Toronto &middot; 11/13 sources healthy &middo
 | [AI Builder Co-op, Summer](https://go.vansh.nyc/1MQ) | KPMG | Montreal, Canada, Toronto, Canada, Calgary, Canada, Vancouver, Canada | 4 days ago |
 | [Data Science Analyst Co-op, Audit AI &amp; Analytics, Summer](https://go.vansh.nyc/1N4) | Bank of Montreal | Toronto, Canada | 5 days ago |
 
-### Loose &middot; 40 to review
+### Loose &middot; 41 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [HRIS &amp; Data Analytics Co-op, Winter 2027](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63) | Hammond Power Solutions | Guelph, ON, Canada | **Today** |
 | [Embedded Software Engineering Intern, Winter 2027](https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors) | L3Harris Technologies | Ottawa, ON, Canada | Yesterday |
 | [AI/ML Research Intern - Autonomous Agents, Summer 2027](https://qualcomm.eightfold.ai/careers/job/446722470696) | Qualcomm | Markham, ON, Canada | 2 days ago |
 | [Software Engineering Co-op, Winter](https://go.vansh.nyc/1PS) | Acceldata | Kitchener, Canada | 2 days ago |
@@ -105,14 +106,14 @@ _Updated Friday 04 December, 05:17 Toronto &middot; 11/13 sources healthy &middo
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 214 | ok |
 | Cohere \[ashby\] | 113 | ok |
-| Faire \[greenhouse\] | 72 | ok |
-| New-Grad-Positions \[tracker\] | 2911 | ok |
-| Summer2027-Internships \[tracker\] | 4871 | ok |
-| Tenstorrent \[greenhouse\] | 137 | ok |
-| Waabi \[lever\] | 76 | ok |
+| Faire \[greenhouse\] | 73 | ok |
+| New-Grad-Positions \[tracker\] | 2895 | ok |
+| Summer2027-Internships \[tracker\] | 4838 | ok |
+| Tenstorrent \[greenhouse\] | 138 | ok |
+| Waabi \[lever\] | 75 | ok |
 | Wealthsimple \[ashby\] | 31 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2580 | ok |
+| vansh-Summer2027 \[tracker\] | 2570 | ok |
 
 <!-- radar:listings:end -->
 
