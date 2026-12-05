@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 05 December, 05:50 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Saturday 05 December, 14:20 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 14 AI/ML matches
 
@@ -53,10 +53,11 @@ _Updated Saturday 05 December, 05:50 Toronto &middot; 11/13 sources healthy &mid
 | [AI Builder Co-op, Summer](https://go.vansh.nyc/1MQ) | KPMG | Montreal, Canada, Toronto, Canada, Calgary, Canada, Vancouver, Canada | 5 days ago |
 | [Data Science Analyst Co-op, Audit AI &amp; Analytics, Summer](https://go.vansh.nyc/1N4) | Bank of Montreal | Toronto, Canada | 6 days ago |
 
-### Loose &middot; 41 to review
+### Loose &middot; 42 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [AI Machine Learning Developer Intern, Winter](https://go.vansh.nyc/1Td) | The Home Depot | Canada | Yesterday |
 | [Payments Associate Intern - Master’s Student - Alternate Solutions Group, Summer 2027](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549) | CIBC | Toronto, ON, Canada | Yesterday |
 | [Simulation Platform Developer Co-op, Winter 2027](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5) | Hammond Power Solutions | Guelph, ON, Canada | Yesterday |
 | [Simulation Platform Developer Co-op, Winter](https://go.vansh.nyc/1SO) | Hammond Power Solutions | Guelph, Canada | Yesterday |
@@ -109,13 +110,13 @@ _Updated Saturday 05 December, 05:50 Toronto &middot; 11/13 sources healthy &mid
 | Canadian-Tech-Internships-2027 \[tracker\] | 217 | ok |
 | Cohere \[ashby\] | 113 | ok |
 | Faire \[greenhouse\] | 73 | ok |
-| New-Grad-Positions \[tracker\] | 3111 | ok |
-| Summer2027-Internships \[tracker\] | 5081 | ok |
+| New-Grad-Positions \[tracker\] | 3107 | ok |
+| Summer2027-Internships \[tracker\] | 5079 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 73 | ok |
 | Wealthsimple \[ashby\] | 31 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2595 | ok |
+| vansh-Summer2027 \[tracker\] | 2597 | ok |
 
 <!-- radar:listings:end -->
 
