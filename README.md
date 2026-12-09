@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Tuesday 08 December, 08:20 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Tuesday 08 December, 19:48 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 10 AI/ML matches
+### Strict &middot; 5 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -43,16 +43,14 @@ _Updated Tuesday 08 December, 08:20 Toronto &middot; 11/13 sources healthy &midd
 | [Data Engineering Intern, AI &amp; Analytics, Summer](https://go.vansh.nyc/1PO) | Rivian and Volkswagen Group Technologies | Toronto, Canada | 6 days ago |
 | [AI/ML Research Intern, Autonomous Agents, Summer](https://go.vansh.nyc/1PI) | Qualcomm | Markham, Canada | 6 days ago |
 | [Software Engineering Intern, AI Inference Systems, Summer](https://go.vansh.nyc/1Pq) | NVIDIA | Toronto, Canada | 6 days ago |
-| [ML Engineering Intern, Infrastructure, Spring](https://go.vansh.nyc/1P4) | Peripheral | Toronto, Canada | 7 days ago |
-| [ML Engineering Intern, Reconstruction, Spring](https://go.vansh.nyc/1P5) | Peripheral | Toronto, Canada | 7 days ago |
-| [ML Engineering Intern, Motion Capture, Spring](https://go.vansh.nyc/1P6) | Peripheral | Toronto, Canada | 7 days ago |
-| [Software Engineer Intern, AI Inference Systems, Summer](https://go.vansh.nyc/1PF) | NVIDIA | Remote, Canada | 7 days ago |
-| [AI Vision &amp; Machine Learning Co-op, Winter](https://go.vansh.nyc/1Ob) | Magna | Brampton, Canada | 7 days ago |
 
-### Loose &middot; 29 to review
+### Loose &middot; 23 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [FPGA Digital Design Engineer Intern, Summer 2027](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply) | Kepler Communications | Toronto, ON, Canada | **Today** |
+| [Macro Strategies Intern Co-op, Winter 2027](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Validus Risk Management | Toronto, ON, Canada | **Today** |
+| [Software Engineer Co-op, N/A](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) | Generac | Toronto, ON, Canada | Yesterday |
 | [Data Analyst Co-op Intern - Equities Execution Consulting, Winter 2027](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Cboe | Toronto, ON, Canada | 2 days ago |
 | [Software Engineer Intern, Summer 2027](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Proofpoint | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | 2 days ago |
 | [Software Developer Co-op, SharePoint &amp; Automation, Winter](https://go.vansh.nyc/1TJ) | Hammond Power Solutions | Guelph, Canada | 3 days ago |
@@ -73,15 +71,6 @@ _Updated Tuesday 08 December, 08:20 Toronto &middot; 11/13 sources healthy &midd
 | [Open Source Software Developer Co-op, N/A](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370) | Blackberry | Ottawa, ON, Canada | 6 days ago |
 | [Software Quality Assurance Intern, Summer](https://go.vansh.nyc/1Pn) | Eaton | Brossard, Canada | 6 days ago |
 | [Software Development Intern, Summer](https://go.vansh.nyc/1Po) | Eaton | Brossard, Canada | 6 days ago |
-| [Associate Data Solutions Consultant Intern, Summer](https://go.vansh.nyc/1OL) | Klick | Toronto, Canada | 7 days ago |
-| [Associate Data Solutions Consultant Intern, Summer 2027](https://jobs.smartrecruiters.com/Klick1/744000164669430) | Klick | Toronto, ON, Canada | 7 days ago |
-| [Associate Analyst Intern, Summer 2027](https://jobs.smartrecruiters.com/Klick1/744000164670459) | Klick | Toronto, ON, Canada | 7 days ago |
-| [Software Engineer Intern - AI Inference Systems, Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | NVIDIA | Canada, Remote in Canada | 7 days ago |
-| [Developer Intern, Winter 2027](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770) | TMX Group | Toronto, ON, Canada | 7 days ago |
-| [Open Source Software Developer Co-op, N/A](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369) | Blackberry | Ottawa, ON, Canada | 7 days ago |
-| [Software Developer Intern - Full-Stack Development, N/A](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) | SOTI | Mississauga, ON, Canada | 7 days ago |
-| [Software Engineer New Grad - Card Expansion](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Machine Learning Engineer Intern, Summer 2027](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004) | Zynga | Toronto, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -91,15 +80,15 @@ _Updated Tuesday 08 December, 08:20 Toronto &middot; 11/13 sources healthy &midd
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 221 | ok |
-| Cohere \[ashby\] | 111 | ok |
-| Faire \[greenhouse\] | 77 | ok |
-| New-Grad-Positions \[tracker\] | 3107 | ok |
-| Summer2027-Internships \[tracker\] | 5064 | ok |
-| Tenstorrent \[greenhouse\] | 144 | ok |
+| Cohere \[ashby\] | 108 | ok |
+| Faire \[greenhouse\] | 80 | ok |
+| New-Grad-Positions \[tracker\] | 3141 | ok |
+| Summer2027-Internships \[tracker\] | 5101 | ok |
+| Tenstorrent \[greenhouse\] | 143 | ok |
 | Waabi \[lever\] | 72 | ok |
-| Wealthsimple \[ashby\] | 30 | ok |
+| Wealthsimple \[ashby\] | 31 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2630 | ok |
+| vansh-Summer2027 \[tracker\] | 2643 | ok |
 
 <!-- radar:listings:end -->
 
