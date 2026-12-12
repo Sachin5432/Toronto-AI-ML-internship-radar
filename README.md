@@ -32,12 +32,14 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 11 December, 05:20 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 11 December, 23:17 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 14 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Engineer Intern - ML Infrastructure, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Huawei | Waterloo, ON, Canada | **Today** |
+| [Engineer Intern - AI Evaluation, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | Huawei | Waterloo, ON, Canada | **Today** |
 | [Data Engineering Intern, Pod Data Enablement, Summer](https://go.vansh.nyc/1XD) | Mackenzie Investments | Toronto, Canada | Yesterday |
 | [Data Scientist Intern, Summer](https://go.vansh.nyc/1WR) | Capital One | Toronto, Canada | Yesterday |
 | [AI Engineer Intern, N/A](https://dfx5hq.bamboohr.com/careers/67/) | DFX5 | Toronto, ON, Canada | 2 days ago |
@@ -50,17 +52,24 @@ _Updated Friday 11 December, 05:20 Toronto &middot; 11/13 sources healthy &middo
 | [Robotics Software Development Engineer Intern, Summer](https://go.vansh.nyc/1Ws) | Amazon | Toronto, Canada | 2 days ago |
 | [Machine Learning Engineer Intern, N/A](https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor) | Multiverse Computing | Toronto, ON, Canada | 2 days ago |
 | [Marketing AI &amp; Automation Student Developer Intern, Winter 2027](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344) | Blackberry | Waterloo, ON, Canada | 3 days ago |
-| [Software Developer – AI Co-op, Winter 2027](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6) | Hammond Power Solutions | Guelph, ON, Canada | 7 days ago |
-| [Software Developer Co-op, AI, Winter](https://go.vansh.nyc/1SP) | Hammond Power Solutions | Guelph, Canada | 7 days ago |
 
-### Loose &middot; 42 to review
+### Loose &middot; 44 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Engineer Intern - Inference Runtime, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | Huawei | Waterloo, ON, Canada | **Today** |
+| [Engineer Intern - GPU Performance, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) | Huawei | Waterloo, ON, Canada | **Today** |
+| [Electrical Design and Embedded Software Engineer Intern, Summer](https://go.vansh.nyc/1Y2) | Dana | Boucherville, Canada | **Today** |
 | [Cyber Co-op, T&amp;T, Winter](https://go.vansh.nyc/1XS) | Deloitte | Toronto, Canada | Yesterday |
 | [Analyst Intern, Software Engineering, Innovation CoE, Summer](https://go.vansh.nyc/1XX) | Deloitte | Toronto, Canada | Yesterday |
+| [Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA, N/A](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) | University of Ottawa | Ottawa, ON, Canada | Yesterday |
+| [Creditor Insurance Product Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Royal Bank of Canada | Mississauga, ON, Canada | Yesterday |
+| [Product Manager Intern - Product Delivery and Growth - Commercial Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
+| [Data Analyst Intern - Commercial Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
+| [Software Engineer Intern, Summer 2027](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | Mastercard | Toronto, ON, Canada | Yesterday |
 | [Quant Developer – Early Career](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada, United States | Yesterday |
 | [Data Analytics Engineering Intern, Summer](https://go.vansh.nyc/1WS) | Capital One | Toronto, Canada | Yesterday |
+| [Software QA Intern, Winter](https://go.vansh.nyc/1Y0) | VITALL | Remote, Canada, Toronto, Canada | 2 days ago |
 | [AWS Developer Intern, N/A](https://dfx5hq.bamboohr.com/careers/69/) | DFX5 | Toronto, ON, Canada | 2 days ago |
 | [AWS Developer Intern, Summer](https://go.vansh.nyc/1Wu) | DFX5 | Toronto, Canada | 2 days ago |
 | [Wealth Management Technology/Developer Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | 2 days ago |
@@ -92,13 +101,6 @@ _Updated Friday 11 December, 05:20 Toronto &middot; 11/13 sources healthy &middo
 | [Data Analyst Co-op Intern - Equities Execution Consulting, Winter 2027](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Cboe | Toronto, ON, Canada | 5 days ago |
 | [Software Engineer Intern, Summer 2027](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Proofpoint | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | 5 days ago |
 | [Software Developer Co-op, SharePoint &amp; Automation, Winter](https://go.vansh.nyc/1TJ) | Hammond Power Solutions | Guelph, Canada | 6 days ago |
-| [AI Machine Learning Developer Intern, Winter](https://go.vansh.nyc/1Td) | The Home Depot | Canada | 7 days ago |
-| [Payments Associate Intern - Master’s Student - Alternate Solutions Group, Summer 2027](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549) | CIBC | Toronto, ON, Canada | 7 days ago |
-| [Simulation Platform Developer Co-op, Winter 2027](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5) | Hammond Power Solutions | Guelph, ON, Canada | 7 days ago |
-| [Simulation Platform Developer Co-op, Winter](https://go.vansh.nyc/1SO) | Hammond Power Solutions | Guelph, Canada | 7 days ago |
-| [Sales Analytics Student Intern - Sales Strategy &amp; Business Analytics, Summer 2027](https://kawartha.bamboohr.com/careers/694/) | Kawartha Dairy | Kawartha Lakes, ON, Canada | 7 days ago |
-| [Engineer Intern - Research, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-research) | Huawei | Markham, ON, Canada | 7 days ago |
-| [HRIS &amp; Data Analytics Co-op, Winter 2027](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63) | Hammond Power Solutions | Guelph, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -107,16 +109,16 @@ _Updated Friday 11 December, 05:20 Toronto &middot; 11/13 sources healthy &middo
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 228 | ok |
-| Cohere \[ashby\] | 110 | ok |
-| Faire \[greenhouse\] | 74 | ok |
-| New-Grad-Positions \[tracker\] | 3065 | ok |
-| Summer2027-Internships \[tracker\] | 5056 | ok |
-| Tenstorrent \[greenhouse\] | 142 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 223 | ok |
+| Cohere \[ashby\] | 114 | ok |
+| Faire \[greenhouse\] | 71 | ok |
+| New-Grad-Positions \[tracker\] | 3079 | ok |
+| Summer2027-Internships \[tracker\] | 5058 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Wealthsimple \[ashby\] | 23 | ok |
+| Wealthsimple \[ashby\] | 21 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2683 | ok |
+| vansh-Summer2027 \[tracker\] | 2696 | ok |
 
 <!-- radar:listings:end -->
 
