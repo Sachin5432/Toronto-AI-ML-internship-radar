@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 13 December, 03:40 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Sunday 13 December, 20:02 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 14 AI/ML matches
 
@@ -53,7 +53,7 @@ _Updated Sunday 13 December, 03:40 Toronto &middot; 11/13 sources healthy &middo
 | [Machine Learning Engineer Intern, N/A](https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor) | Multiverse Computing | Toronto, ON, Canada | 4 days ago |
 | [Marketing AI &amp; Automation Student Developer Intern, Winter 2027](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344) | Blackberry | Waterloo, ON, Canada | 5 days ago |
 
-### Loose &middot; 44 to review
+### Loose &middot; 42 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -99,8 +99,6 @@ _Updated Sunday 13 December, 03:40 Toronto &middot; 11/13 sources healthy &middo
 | [Macro Strategies Intern Co-op, Winter 2027](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Validus Risk Management | Toronto, ON, Canada | 5 days ago |
 | [Software Engineer Co-op, N/A](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) | Generac | Toronto, ON, Canada | 6 days ago |
 | [Software Engineer Co-op, Winter](https://go.vansh.nyc/1VC) | Generac | Toronto, Canada | 6 days ago |
-| [Data Analyst Co-op Intern - Equities Execution Consulting, Winter 2027](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Cboe | Toronto, ON, Canada | 7 days ago |
-| [Software Engineer Intern, Summer 2027](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Proofpoint | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | 7 days ago |
 
 ### Sources
 
@@ -109,16 +107,16 @@ _Updated Sunday 13 December, 03:40 Toronto &middot; 11/13 sources healthy &middo
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 221 | ok |
-| Cohere \[ashby\] | 117 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 247 | ok |
+| Cohere \[ashby\] | 118 | ok |
 | Faire \[greenhouse\] | 71 | ok |
-| New-Grad-Positions \[tracker\] | 3051 | ok |
+| New-Grad-Positions \[tracker\] | 3050 | ok |
 | Summer2027-Internships \[tracker\] | 5039 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Wealthsimple \[ashby\] | 21 | ok |
+| Wealthsimple \[ashby\] | 20 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2714 | ok |
+| vansh-Summer2027 \[tracker\] | 2730 | ok |
 
 <!-- radar:listings:end -->
 
