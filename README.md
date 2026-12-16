@@ -32,12 +32,13 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Wednesday 16 December, 01:37 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Wednesday 16 December, 13:01 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 16 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [AI Engineering Intern, Summer](https://go.vansh.nyc/22B) | Synopsys | Mississauga, Canada | **Today** |
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | Yesterday |
 | [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 3 days ago |
 | [Engineer Intern - ML Infrastructure, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Huawei | Waterloo, ON, Canada | 5 days ago |
@@ -53,12 +54,12 @@ _Updated Wednesday 16 December, 01:37 Toronto &middot; 11/13 sources healthy &mi
 | [AI Operator Co-op, Winter](https://go.vansh.nyc/1Wt) | Halyard | Toronto, Canada | 7 days ago |
 | [Robotics Software Development Engineer Intern, N/A](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | Amazon | Toronto, ON, Canada | 7 days ago |
 | [Robotics Software Development Engineer Intern, Summer](https://go.vansh.nyc/1Ws) | Amazon | Toronto, Canada | 7 days ago |
-| [Machine Learning Engineer Intern, N/A](https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor) | Multiverse Computing | Toronto, ON, Canada | 7 days ago |
 
-### Loose &middot; 99 to review
+### Loose &middot; 100 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | **Today** |
 | [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern, Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | Yesterday |
 | [Full Stack Developer Co-op, GBM Trade Floor Technology Consultant, Summer](https://go.vansh.nyc/21B) | Scotiabank | Toronto, Canada | Yesterday |
 | [Engineering Intern, N/A](https://csmc.bamboohr.com/careers/66/) | Canadian Strategic Missions | Waterloo, ON, Canada | Yesterday |
@@ -166,16 +167,16 @@ _Updated Wednesday 16 December, 01:37 Toronto &middot; 11/13 sources healthy &mi
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 200 | ok |
-| Cohere \[ashby\] | 125 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 198 | ok |
+| Cohere \[ashby\] | 128 | ok |
 | Faire \[greenhouse\] | 70 | ok |
-| New-Grad-Positions \[tracker\] | 3103 | ok |
-| Summer2027-Internships \[tracker\] | 5095 | ok |
-| Tenstorrent \[greenhouse\] | 140 | ok |
-| Waabi \[lever\] | 69 | ok |
-| Wealthsimple \[ashby\] | 21 | ok |
+| New-Grad-Positions \[tracker\] | 3092 | ok |
+| Summer2027-Internships \[tracker\] | 5089 | ok |
+| Tenstorrent \[greenhouse\] | 142 | ok |
+| Waabi \[lever\] | 68 | ok |
+| Wealthsimple \[ashby\] | 20 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2830 | ok |
+| vansh-Summer2027 \[tracker\] | 2833 | ok |
 
 <!-- radar:listings:end -->
 
