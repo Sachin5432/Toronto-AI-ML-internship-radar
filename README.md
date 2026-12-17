@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 17 December, 14:04 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Thursday 17 December, 17:51 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 10 AI/ML matches
 
@@ -49,15 +49,18 @@ _Updated Thursday 17 December, 14:04 Toronto &middot; 11/13 sources healthy &mid
 | [Data Engineering Intern, Pod Data Enablement, Summer](https://go.vansh.nyc/1XD) | Mackenzie Investments | Toronto, Canada | 7 days ago |
 | [Data Engineer New Grad](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289) | Avanade | Toronto, ON, Canada | 7 days ago |
 
-### Loose &middot; 91 to review
+### Loose &middot; 94 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Junior Data Analyst Co-op, Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | TechInsights | Ottawa, ON, Canada | **Today** |
+| [Junior Data Analyst Co-op, Winter](https://go.vansh.nyc/23T) | TechInsights | Ottawa, Canada | **Today** |
 | [Avionics Intern - Avionics, Spring 2027](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | **Today** |
 | [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada | **Today** |
 | [Embedded Systems Developer Intern, N/A](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Q-Block Computing | Ottawa, ON, Canada | **Today** |
 | [Global Markets Analyst Intern - Quantitative, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
 | [High Speed SerDes Logic Design Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Intel | Toronto, ON, Canada | Yesterday |
+| [High Speed SerDes Logic Design Intern, Summer](https://go.vansh.nyc/23S) | Intel | Toronto, Canada | Yesterday |
 | [Research &amp; Insights Co-op, Winter 2027, Summer 2027](https://boards.greenhouse.io/embed/job_app?token=8496320) | FanDuel | Toronto, ON, Canada | Yesterday |
 | [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | Yesterday |
 | [High Speed Serdes Post-Silicon Validation PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125) | Intel | Toronto, ON, Canada | 2 days ago |
@@ -152,16 +155,16 @@ _Updated Thursday 17 December, 14:04 Toronto &middot; 11/13 sources healthy &mid
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 198 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 195 | ok |
 | Cohere \[ashby\] | 128 | ok |
-| Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3095 | ok |
-| Summer2027-Internships \[tracker\] | 5168 | ok |
+| Faire \[greenhouse\] | 64 | ok |
+| New-Grad-Positions \[tracker\] | 3100 | ok |
+| Summer2027-Internships \[tracker\] | 5181 | ok |
 | Tenstorrent \[greenhouse\] | 144 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 20 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2858 | ok |
+| vansh-Summer2027 \[tracker\] | 2862 | ok |
 
 <!-- radar:listings:end -->
 
