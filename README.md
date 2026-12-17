@@ -32,16 +32,16 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 17 December, 01:02 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Thursday 17 December, 08:17 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 11 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
 | [AI Engineering Intern, Summer](https://go.vansh.nyc/22B) | Synopsys | Mississauga, Canada | Yesterday |
-| [AI Program Intern, Summer](https://go.vansh.nyc/23o) | Mackenzie Investments | Toronto, Canada | 2 days ago |
 | [Machine Learning Research Intern, N/A](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) | Superhuman | Toronto, ON, Canada, NYC | 2 days ago |
 | [Machine Learning Research Intern, Summer](https://go.vansh.nyc/22L) | Superhuman | Toronto, Canada, New York, NY | 2 days ago |
+| [AI Program Intern, Summer](https://go.vansh.nyc/23o) | Mackenzie Investments | Toronto, Canada | 2 days ago |
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 2 days ago |
 | [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 4 days ago |
 | [Engineer Intern - ML Infrastructure, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Huawei | Waterloo, ON, Canada | 6 days ago |
@@ -50,10 +50,11 @@ _Updated Thursday 17 December, 01:02 Toronto &middot; 11/13 sources healthy &mid
 | [Data Engineer New Grad](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289) | Avanade | Toronto, ON, Canada | 7 days ago |
 | [Data Scientist Intern, Summer](https://go.vansh.nyc/1WR) | Capital One | Toronto, Canada | 7 days ago |
 
-### Loose &middot; 88 to review
+### Loose &middot; 89 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Embedded Systems Developer Intern, N/A](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Q-Block Computing | Ottawa, ON, Canada | **Today** |
 | [Global Markets Analyst Intern - Quantitative, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
 | [Research &amp; Insights Co-op, Winter 2027, Summer 2027](https://boards.greenhouse.io/embed/job_app?token=8496320) | FanDuel | Toronto, ON, Canada | Yesterday |
 | [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | Yesterday |
@@ -153,13 +154,13 @@ _Updated Thursday 17 December, 01:02 Toronto &middot; 11/13 sources healthy &mid
 | Canadian-Tech-Internships-2027 \[tracker\] | 198 | ok |
 | Cohere \[ashby\] | 127 | ok |
 | Faire \[greenhouse\] | 70 | ok |
-| New-Grad-Positions \[tracker\] | 3092 | ok |
-| Summer2027-Internships \[tracker\] | 5112 | ok |
-| Tenstorrent \[greenhouse\] | 144 | ok |
+| New-Grad-Positions \[tracker\] | 3091 | ok |
+| Summer2027-Internships \[tracker\] | 5155 | ok |
+| Tenstorrent \[greenhouse\] | 143 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 20 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2854 | ok |
+| vansh-Summer2027 \[tracker\] | 2853 | ok |
 
 <!-- radar:listings:end -->
 
