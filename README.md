@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 17 December, 17:51 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Thursday 17 December, 21:25 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 10 AI/ML matches
+### Strict &middot; 8 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -46,10 +46,8 @@ _Updated Thursday 17 December, 17:51 Toronto &middot; 11/13 sources healthy &mid
 | [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 4 days ago |
 | [Engineer Intern - ML Infrastructure, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Huawei | Waterloo, ON, Canada | 6 days ago |
 | [Engineer Intern - AI Evaluation, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | Huawei | Waterloo, ON, Canada | 6 days ago |
-| [Data Engineering Intern, Pod Data Enablement, Summer](https://go.vansh.nyc/1XD) | Mackenzie Investments | Toronto, Canada | 7 days ago |
-| [Data Engineer New Grad](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289) | Avanade | Toronto, ON, Canada | 7 days ago |
 
-### Loose &middot; 94 to review
+### Loose &middot; 87 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -61,6 +59,7 @@ _Updated Thursday 17 December, 17:51 Toronto &middot; 11/13 sources healthy &mid
 | [Global Markets Analyst Intern - Quantitative, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
 | [High Speed SerDes Logic Design Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Intel | Toronto, ON, Canada | Yesterday |
 | [High Speed SerDes Logic Design Intern, Summer](https://go.vansh.nyc/23S) | Intel | Toronto, Canada | Yesterday |
+| [AI &amp; Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
 | [Research &amp; Insights Co-op, Winter 2027, Summer 2027](https://boards.greenhouse.io/embed/job_app?token=8496320) | FanDuel | Toronto, ON, Canada | Yesterday |
 | [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | Yesterday |
 | [High Speed Serdes Post-Silicon Validation PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125) | Intel | Toronto, ON, Canada | 2 days ago |
@@ -139,14 +138,6 @@ _Updated Thursday 17 December, 17:51 Toronto &middot; 11/13 sources healthy &mid
 | [Engineer Intern - Inference Runtime, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | Huawei | Waterloo, ON, Canada | 6 days ago |
 | [Engineer Intern - GPU Performance, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) | Huawei | Waterloo, ON, Canada | 6 days ago |
 | [Electrical Design and Embedded Software Engineer Intern, Summer](https://go.vansh.nyc/1Y2) | Dana | Boucherville, Canada | 6 days ago |
-| [Cyber Co-op, T&amp;T, Winter](https://go.vansh.nyc/1XS) | Deloitte | Toronto, Canada | 7 days ago |
-| [Analyst Intern, Software Engineering, Innovation CoE, Summer](https://go.vansh.nyc/1XX) | Deloitte | Toronto, Canada | 7 days ago |
-| [Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA, N/A](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) | University of Ottawa | Ottawa, ON, Canada | 7 days ago |
-| [Creditor Insurance Product Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Royal Bank of Canada | Mississauga, ON, Canada | 7 days ago |
-| [Product Manager Intern - Product Delivery and Growth - Commercial Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Analyst Intern - Commercial Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Software Engineer Intern, Summer 2027](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | Mastercard | Toronto, ON, Canada | 7 days ago |
-| [Quant Developer – Early Career](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada, United States | 7 days ago |
 
 ### Sources
 
@@ -156,15 +147,15 @@ _Updated Thursday 17 December, 17:51 Toronto &middot; 11/13 sources healthy &mid
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 195 | ok |
-| Cohere \[ashby\] | 128 | ok |
+| Cohere \[ashby\] | 130 | ok |
 | Faire \[greenhouse\] | 64 | ok |
-| New-Grad-Positions \[tracker\] | 3100 | ok |
-| Summer2027-Internships \[tracker\] | 5181 | ok |
-| Tenstorrent \[greenhouse\] | 144 | ok |
+| New-Grad-Positions \[tracker\] | 3112 | ok |
+| Summer2027-Internships \[tracker\] | 5198 | ok |
+| Tenstorrent \[greenhouse\] | 143 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 20 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2862 | ok |
+| vansh-Summer2027 \[tracker\] | 2857 | ok |
 
 <!-- radar:listings:end -->
 
