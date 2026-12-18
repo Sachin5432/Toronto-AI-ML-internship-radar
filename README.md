@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 18 December, 04:44 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 18 December, 11:18 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 8 AI/ML matches
+### Strict &middot; 6 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -44,10 +44,8 @@ _Updated Friday 18 December, 04:44 Toronto &middot; 11/13 sources healthy &middo
 | [AI Program Intern, Summer](https://go.vansh.nyc/23o) | Mackenzie Investments | Toronto, Canada | 3 days ago |
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 3 days ago |
 | [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 5 days ago |
-| [Engineer Intern - ML Infrastructure, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Huawei | Waterloo, ON, Canada | 7 days ago |
-| [Engineer Intern - AI Evaluation, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | Huawei | Waterloo, ON, Canada | 7 days ago |
 
-### Loose &middot; 87 to review
+### Loose &middot; 84 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -135,9 +133,6 @@ _Updated Friday 18 December, 04:44 Toronto &middot; 11/13 sources healthy &middo
 | [Data Analyst Intern - CLAO - 8 Months, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
 | [Data Analyst Intern - CLAO, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050-1) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
 | [Security Analyst Intern, Winter](https://go.vansh.nyc/1YU) | Schneider Electric | Victoria, Canada | 6 days ago |
-| [Engineer Intern - Inference Runtime, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | Huawei | Waterloo, ON, Canada | 7 days ago |
-| [Engineer Intern - GPU Performance, N/A](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) | Huawei | Waterloo, ON, Canada | 7 days ago |
-| [Electrical Design and Embedded Software Engineer Intern, Summer](https://go.vansh.nyc/1Y2) | Dana | Boucherville, Canada | 7 days ago |
 
 ### Sources
 
@@ -147,15 +142,15 @@ _Updated Friday 18 December, 04:44 Toronto &middot; 11/13 sources healthy &middo
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 195 | ok |
-| Cohere \[ashby\] | 130 | ok |
+| Cohere \[ashby\] | 131 | ok |
 | Faire \[greenhouse\] | 64 | ok |
-| New-Grad-Positions \[tracker\] | 3093 | ok |
-| Summer2027-Internships \[tracker\] | 5175 | ok |
-| Tenstorrent \[greenhouse\] | 142 | ok |
+| New-Grad-Positions \[tracker\] | 3059 | ok |
+| Summer2027-Internships \[tracker\] | 5148 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 20 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2866 | ok |
+| vansh-Summer2027 \[tracker\] | 2890 | ok |
 
 <!-- radar:listings:end -->
 
