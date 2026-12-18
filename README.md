@@ -32,12 +32,14 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 18 December, 11:18 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 18 December, 16:11 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 6 AI/ML matches
+### Strict &middot; 8 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | **Today** |
+| [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | Yesterday |
 | [AI Engineering Intern, Summer](https://go.vansh.nyc/22B) | Synopsys | Mississauga, Canada | 2 days ago |
 | [Machine Learning Research Intern, N/A](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) | Superhuman | Toronto, ON, Canada, NYC | 3 days ago |
 | [Machine Learning Research Intern, Summer](https://go.vansh.nyc/22L) | Superhuman | Toronto, Canada, New York, NY | 3 days ago |
@@ -45,10 +47,16 @@ _Updated Friday 18 December, 11:18 Toronto &middot; 11/13 sources healthy &middo
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 3 days ago |
 | [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 5 days ago |
 
-### Loose &middot; 84 to review
+### Loose &middot; 90 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Software Engineering Intern, Research and Development Engineering, Summer](https://go.vansh.nyc/257) | Eaton | Burlington, Canada | **Today** |
+| [Software Engineering Intern - Research &amp; Development Engineering, Summer 2027](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | Burlington, ON, Canada | **Today** |
+| [Wealth Management Summer Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Royal Bank of Canada | Richmond Hill, ON, Canada | Yesterday |
+| [Silicon Photonics &amp; Validation Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | Marvell | Ottawa, ON, Canada | Yesterday |
+| [Design Verification Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) | Marvell | Ottawa, ON, Canada | Yesterday |
+| [AI Intern, Summer](https://go.vansh.nyc/253) | IGM Financial | Canada | Yesterday |
 | [Junior Data Analyst Co-op, Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | TechInsights | Ottawa, ON, Canada | Yesterday |
 | [Junior Data Analyst Co-op, Winter](https://go.vansh.nyc/23T) | TechInsights | Ottawa, Canada | Yesterday |
 | [Avionics Intern - Avionics, Spring 2027](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | Yesterday |
@@ -142,15 +150,15 @@ _Updated Friday 18 December, 11:18 Toronto &middot; 11/13 sources healthy &middo
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 195 | ok |
-| Cohere \[ashby\] | 131 | ok |
-| Faire \[greenhouse\] | 64 | ok |
-| New-Grad-Positions \[tracker\] | 3059 | ok |
-| Summer2027-Internships \[tracker\] | 5148 | ok |
-| Tenstorrent \[greenhouse\] | 140 | ok |
+| Cohere \[ashby\] | 132 | ok |
+| Faire \[greenhouse\] | 65 | ok |
+| New-Grad-Positions \[tracker\] | 3061 | ok |
+| Summer2027-Internships \[tracker\] | 5171 | ok |
+| Tenstorrent \[greenhouse\] | 141 | ok |
 | Waabi \[lever\] | 68 | ok |
-| Wealthsimple \[ashby\] | 20 | ok |
+| Wealthsimple \[ashby\] | 21 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2890 | ok |
+| vansh-Summer2027 \[tracker\] | 2894 | ok |
 
 <!-- radar:listings:end -->
 
