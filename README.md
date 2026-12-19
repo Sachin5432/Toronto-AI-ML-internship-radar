@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 19 December, 01:21 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Saturday 19 December, 08:18 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 8 AI/ML matches
 
@@ -47,7 +47,7 @@ _Updated Saturday 19 December, 01:21 Toronto &middot; 11/13 sources healthy &mid
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 4 days ago |
 | [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 6 days ago |
 
-### Loose &middot; 90 to review
+### Loose &middot; 89 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -140,7 +140,6 @@ _Updated Saturday 19 December, 01:21 Toronto &middot; 11/13 sources healthy &mid
 | [Full Stack Software Engineer Intern, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) | Capital One | Toronto, ON, Canada | 6 days ago |
 | [Data Analyst Intern - CLAO - 8 Months, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050) | Royal Bank of Canada | Toronto, ON, Canada | 6 days ago |
 | [Data Analyst Intern - CLAO, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050-1) | Royal Bank of Canada | Toronto, ON, Canada | 6 days ago |
-| [Security Analyst Intern, Winter](https://go.vansh.nyc/1YU) | Schneider Electric | Victoria, Canada | 7 days ago |
 
 ### Sources
 
@@ -152,13 +151,13 @@ _Updated Saturday 19 December, 01:21 Toronto &middot; 11/13 sources healthy &mid
 | Canadian-Tech-Internships-2027 \[tracker\] | 245 | ok |
 | Cohere \[ashby\] | 135 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3057 | ok |
-| Summer2027-Internships \[tracker\] | 5155 | ok |
+| New-Grad-Positions \[tracker\] | 3053 | ok |
+| Summer2027-Internships \[tracker\] | 5154 | ok |
 | Tenstorrent \[greenhouse\] | 141 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 21 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2927 | ok |
+| vansh-Summer2027 \[tracker\] | 2926 | ok |
 
 <!-- radar:listings:end -->
 
