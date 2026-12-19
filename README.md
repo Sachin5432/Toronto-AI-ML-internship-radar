@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 18 December, 16:11 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 18 December, 19:36 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 8 AI/ML matches
 
@@ -149,16 +149,16 @@ _Updated Friday 18 December, 16:11 Toronto &middot; 11/13 sources healthy &middo
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 195 | ok |
-| Cohere \[ashby\] | 132 | ok |
-| Faire \[greenhouse\] | 65 | ok |
-| New-Grad-Positions \[tracker\] | 3061 | ok |
-| Summer2027-Internships \[tracker\] | 5171 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 245 | ok |
+| Cohere \[ashby\] | 134 | ok |
+| Faire \[greenhouse\] | 69 | ok |
+| New-Grad-Positions \[tracker\] | 3065 | ok |
+| Summer2027-Internships \[tracker\] | 5174 | ok |
 | Tenstorrent \[greenhouse\] | 141 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 21 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2894 | ok |
+| vansh-Summer2027 \[tracker\] | 2918 | ok |
 
 <!-- radar:listings:end -->
 
