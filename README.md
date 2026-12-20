@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 20 December, 08:27 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Sunday 20 December, 13:30 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 8 AI/ML matches
 
@@ -152,12 +152,12 @@ _Updated Sunday 20 December, 08:27 Toronto &middot; 11/13 sources healthy &middo
 | Cohere \[ashby\] | 135 | ok |
 | Faire \[greenhouse\] | 69 | ok |
 | New-Grad-Positions \[tracker\] | 3045 | ok |
-| Summer2027-Internships \[tracker\] | 5150 | ok |
-| Tenstorrent \[greenhouse\] | 141 | ok |
+| Summer2027-Internships \[tracker\] | 5152 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 21 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2947 | ok |
+| vansh-Summer2027 \[tracker\] | 2954 | ok |
 
 <!-- radar:listings:end -->
 
