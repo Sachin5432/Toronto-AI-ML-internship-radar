@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Monday 21 December, 04:07 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Monday 21 December, 14:05 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 7 AI/ML matches
 
@@ -46,10 +46,12 @@ _Updated Monday 21 December, 04:07 Toronto &middot; 11/13 sources healthy &middo
 | [AI Program Intern, Summer](https://go.vansh.nyc/23o) | Mackenzie Investments | Toronto, Canada | 6 days ago |
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 6 days ago |
 
-### Loose &middot; 51 to review
+### Loose &middot; 46 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
+| [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
 | [Software Engineering Intern, Research and Development Engineering, Summer](https://go.vansh.nyc/257) | Eaton | Burlington, Canada | 3 days ago |
 | [Software Engineering Intern - Research &amp; Development Engineering, Summer 2027](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | Burlington, ON, Canada | 3 days ago |
 | [Wealth Management Summer Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Royal Bank of Canada | Richmond Hill, ON, Canada | 4 days ago |
@@ -94,13 +96,6 @@ _Updated Monday 21 December, 04:07 Toronto &middot; 11/13 sources healthy &middo
 | [Full Stack Software Engineer Intern, Tachyon One, Summer](https://go.vansh.nyc/205) | Capital One | Toronto, Canada | 7 days ago |
 | [Full Stack Software Engineer Intern, Team Sprout, Summer](https://go.vansh.nyc/1ZY) | Capital One | Toronto, Canada | 7 days ago |
 | [Software Developer in Test Co-op, Winter](https://go.vansh.nyc/1ZX) | Solace | Ottawa, Canada | 7 days ago |
-| [Analyst Intern Co-op - GWO, Fall 2027](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919017/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 7 days ago |
-| [Analyst Co-op, GWO, Fall](https://go.vansh.nyc/1ZR) | Scotiabank | Toronto, Canada | 7 days ago |
-| [Wealth Management Data Analytics Internship/Co-op, Summer 2027](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 7 days ago |
-| [Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE, Summer 2027](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 7 days ago |
-| [Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE), Summer](https://go.vansh.nyc/1ZQ) | Scotiabank | Toronto, Canada | 7 days ago |
-| [GIS Co-op, Summer 2027](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) | City of Woodstock | Woodstock, ON, Canada | 7 days ago |
-| [Data Analytics Co-op, Wealth Management, Summer](https://go.vansh.nyc/1ZC) | Scotiabank | Toronto, Canada | 7 days ago |
 
 ### Sources
 
@@ -110,15 +105,15 @@ _Updated Monday 21 December, 04:07 Toronto &middot; 11/13 sources healthy &middo
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 239 | ok |
-| Cohere \[ashby\] | 135 | ok |
+| Cohere \[ashby\] | 138 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3041 | ok |
-| Summer2027-Internships \[tracker\] | 5132 | ok |
-| Tenstorrent \[greenhouse\] | 140 | ok |
-| Waabi \[lever\] | 68 | ok |
-| Wealthsimple \[ashby\] | 21 | ok |
+| New-Grad-Positions \[tracker\] | 3030 | ok |
+| Summer2027-Internships \[tracker\] | 5092 | ok |
+| Tenstorrent \[greenhouse\] | 139 | ok |
+| Waabi \[lever\] | 67 | ok |
+| Wealthsimple \[ashby\] | 25 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2963 | ok |
+| vansh-Summer2027 \[tracker\] | 2946 | ok |
 
 <!-- radar:listings:end -->
 
