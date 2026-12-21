@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 20 December, 17:29 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Sunday 20 December, 21:14 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 8 AI/ML matches
+### Strict &middot; 7 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -45,9 +45,8 @@ _Updated Sunday 20 December, 17:29 Toronto &middot; 11/13 sources healthy &middo
 | [Machine Learning Research Intern, Summer](https://go.vansh.nyc/22L) | Superhuman | Toronto, Canada, New York, NY | 5 days ago |
 | [AI Program Intern, Summer](https://go.vansh.nyc/23o) | Mackenzie Investments | Toronto, Canada | 5 days ago |
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 5 days ago |
-| [Robotics Research Co-op, Physical AI, Summer](https://go.vansh.nyc/1Zx) | Rockwell Automation | Waterloo, Canada | 7 days ago |
 
-### Loose &middot; 89 to review
+### Loose &middot; 51 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -102,44 +101,6 @@ _Updated Sunday 20 December, 17:29 Toronto &middot; 11/13 sources healthy &middo
 | [Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE), Summer](https://go.vansh.nyc/1ZQ) | Scotiabank | Toronto, Canada | 6 days ago |
 | [GIS Co-op, Summer 2027](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) | City of Woodstock | Woodstock, ON, Canada | 6 days ago |
 | [Data Analytics Co-op, Wealth Management, Summer](https://go.vansh.nyc/1ZC) | Scotiabank | Toronto, Canada | 6 days ago |
-| [Developer Co-op - Software Developer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Capital Markets Co-op - QTS - Software Developer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Machine Learning Software Engineer Co-op - Machine Learning Software Engineer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | 7 days ago |
-| [Technology Intern - Developer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Technology &amp; Operations Developer Co-op - Software Developer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1) | Royal Bank of Canada | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
-| [Robotics Research Co-op - Physical AI, Summer 2027](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | Rockwell Automation | Waterloo, ON, Canada | 7 days ago |
-| [Quantitative Technology Services Co-op - Capital Markets, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Technical Operations Co-op - PCO National Office, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) | Royal Bank of Canada | Montreal, QC, Canada, Toronto, ON, Canada, Mississauga, ON, Canada, Vancouver, BC, Canada | 7 days ago |
-| [Data Analyst Co-op Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Business Intelligence Developer/Engineer Intern - Cdo, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Product Management Analyst Intern - CDO, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [AI Engineer Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Product Management Analyst Intern - Chief Data Office, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Full Stack Software Engineer Intern - Team Integrated Storefront, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Backend Software Engineer Intern - Customer Acquisitions App Experience, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Full Stack Software Engineer Intern - Team Sprout, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Backend Software Engineer Intern - Team BackToTheCRedit, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Data Specialist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2) | Royal Bank of Canada | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
-| [Student Intern - Product Delivery and Growth - Commercial Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Technology &amp; Operations Intern - Data Specialists, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3) | Royal Bank of Canada | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
-| [Data Analyst Student Intern - Commercial Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [AI Engineer Intern - HR, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Wealth Management Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | 7 days ago |
-| [Robotics Research Co-op - Physical AI, Summer 2027](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) | Rockwell Automation | Waterloo, ON, Canada | 7 days ago |
-| [Machine Learning Software Engineer Co-op, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | 7 days ago |
-| [Technology &amp; Operations Developer Co-op - Software Developer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2) | Royal Bank of Canada | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
-| [Wealth Management Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-2) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | 7 days ago |
-| [Wealth Management Intern - Technology/Developer, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | 7 days ago |
-| [Software Developer Co-op, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Analyst Intern - Personal Banking, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Business Intelligence Developer/Engineer Intern - Cdo, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Full Stack Software Engineer Intern - Team Pickle, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Full Stack Software Engineer Intern, Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) | Capital One | Toronto, ON, Canada | 7 days ago |
-| [Data Analyst Intern - CLAO - 8 Months, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Analyst Intern - CLAO, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -151,13 +112,13 @@ _Updated Sunday 20 December, 17:29 Toronto &middot; 11/13 sources healthy &middo
 | Canadian-Tech-Internships-2027 \[tracker\] | 239 | ok |
 | Cohere \[ashby\] | 135 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3043 | ok |
-| Summer2027-Internships \[tracker\] | 5151 | ok |
+| New-Grad-Positions \[tracker\] | 3045 | ok |
+| Summer2027-Internships \[tracker\] | 5153 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 68 | ok |
 | Wealthsimple \[ashby\] | 21 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2957 | ok |
+| vansh-Summer2027 \[tracker\] | 2963 | ok |
 
 <!-- radar:listings:end -->
 
