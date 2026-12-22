@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Tuesday 22 December, 04:01 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Tuesday 22 December, 11:53 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 9 AI/ML matches
 
@@ -48,7 +48,7 @@ _Updated Tuesday 22 December, 04:01 Toronto &middot; 11/13 sources healthy &midd
 | [AI Program Intern, Summer](https://go.vansh.nyc/23o) | Mackenzie Investments | Toronto, Canada | 7 days ago |
 | [Senior Recruiter, Early Talent](https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | 7 days ago |
 
-### Loose &middot; 35 to review
+### Loose &middot; 34 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -86,7 +86,6 @@ _Updated Tuesday 22 December, 04:01 Toronto &middot; 11/13 sources healthy &midd
 | [AI Program Intern, Summer 2027](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false) | Mackenzie Investments | Ontario, Canada | 7 days ago |
 | [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern, Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 7 days ago |
 | [Full Stack Developer Co-op, GBM Trade Floor Technology Consultant, Summer](https://go.vansh.nyc/21B) | Scotiabank | Toronto, Canada | 7 days ago |
-| [Engineering Intern, N/A](https://csmc.bamboohr.com/careers/66/) | Canadian Strategic Missions | Waterloo, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -97,9 +96,9 @@ _Updated Tuesday 22 December, 04:01 Toronto &middot; 11/13 sources healthy &midd
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 239 | ok |
 | Cohere \[ashby\] | 139 | ok |
-| Faire \[greenhouse\] | 70 | ok |
-| New-Grad-Positions \[tracker\] | 3042 | ok |
-| Summer2027-Internships \[tracker\] | 5153 | ok |
+| Faire \[greenhouse\] | 68 | ok |
+| New-Grad-Positions \[tracker\] | 3038 | ok |
+| Summer2027-Internships \[tracker\] | 5143 | ok |
 | Tenstorrent \[greenhouse\] | 139 | ok |
 | Waabi \[lever\] | 67 | ok |
 | Wealthsimple \[ashby\] | 25 | ok |
