@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Wednesday 23 December, 05:15 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Wednesday 23 December, 12:26 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 5 AI/ML matches
+### Strict &middot; 4 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -42,13 +42,14 @@ _Updated Wednesday 23 December, 05:15 Toronto &middot; 11/13 sources healthy &mi
 | [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
 | [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 5 days ago |
 | [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | 6 days ago |
-| [AI Engineering Intern, Summer](https://go.vansh.nyc/22B) | Synopsys | Mississauga, Canada | 7 days ago |
 
-### Loose &middot; 33 to review
+### Loose &middot; 34 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Flight Software Engineer Intern, Summer 2027](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | Kepler Communications | Toronto, ON, Canada | **Today** |
 | [Summer Intern - Analytics, Summer 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | Yesterday |
+| [High Speed Serdes Design Validation PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | Intel | Toronto, ON, Canada | Yesterday |
 | [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | Yesterday |
 | [Embedded Software Engineering Intern, Summer](https://go.vansh.nyc/27O) | Kepler Communications Inc. | Toronto, Canada | Yesterday |
 | [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | Yesterday |
@@ -80,7 +81,6 @@ _Updated Wednesday 23 December, 05:15 Toronto &middot; 11/13 sources healthy &mi
 | [High Speed SerDes Logic Design Intern, Summer](https://go.vansh.nyc/23S) | Intel | Toronto, Canada | 7 days ago |
 | [AI &amp; Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
 | [Research &amp; Insights Co-op, Winter 2027, Summer 2027](https://boards.greenhouse.io/embed/job_app?token=8496320) | FanDuel | Toronto, ON, Canada | 7 days ago |
-| [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -90,15 +90,15 @@ _Updated Wednesday 23 December, 05:15 Toronto &middot; 11/13 sources healthy &mi
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 234 | ok |
-| Cohere \[ashby\] | 137 | ok |
+| Cohere \[ashby\] | 139 | ok |
 | Faire \[greenhouse\] | 67 | ok |
-| New-Grad-Positions \[tracker\] | 3025 | ok |
-| Summer2027-Internships \[tracker\] | 5148 | ok |
+| New-Grad-Positions \[tracker\] | 3024 | ok |
+| Summer2027-Internships \[tracker\] | 5155 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 24 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2975 | ok |
+| vansh-Summer2027 \[tracker\] | 2969 | ok |
 
 <!-- radar:listings:end -->
 
