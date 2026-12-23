@@ -32,55 +32,55 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Tuesday 22 December, 21:29 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Wednesday 23 December, 05:15 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 5 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
-| [AI Software Engineer Intern, Winter 2027](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Markham, ON, Canada | 2 days ago |
-| [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
-| [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 4 days ago |
-| [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | 5 days ago |
-| [AI Engineering Intern, Summer](https://go.vansh.nyc/22B) | Synopsys | Mississauga, Canada | 6 days ago |
+| [AI Software Engineer Intern, Winter 2027](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Markham, ON, Canada | 3 days ago |
+| [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
+| [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 5 days ago |
+| [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | 6 days ago |
+| [AI Engineering Intern, Summer](https://go.vansh.nyc/22B) | Synopsys | Mississauga, Canada | 7 days ago |
 
 ### Loose &middot; 33 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
-| [Summer Intern - Analytics, Summer 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | **Today** |
-| [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | **Today** |
-| [Embedded Software Engineering Intern, Summer](https://go.vansh.nyc/27O) | Kepler Communications Inc. | Toronto, Canada | **Today** |
-| [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | **Today** |
-| [Researcher, Digital Agents Intern, N/A](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | Huawei | Montreal, QC, Canada, Markham, ON, Canada | **Today** |
-| [Impact Analyst Intern - Two positions available, Summer 2027](https://rallyassets.bamboohr.com/careers/77/) | Rally Assets | Toronto, ON, Canada | **Today** |
-| [Financial Crimes Reporting Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
-| [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
-| [Data Analyst Intern, Summer 2027](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) | Sun Life | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | Yesterday |
-| [Software Engineer Intern, Summer 2027](https://myjobs.adp.com/bessemer/job/5001244571500) | Bessemer Trust | Woodbridge Township, NJ | Yesterday |
-| [Software Engineering Intern, Summer](https://go.vansh.nyc/27B) | Precision Drilling Corporation | Nisku, Canada | Yesterday |
-| [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
-| [Credit Modeling Intern - Credit Modeling &amp; Methodology, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
-| [Credit Modeling &amp; Methodology Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
-| [GenAI Engineer Co-op, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
-| [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
-| [Software Engineering Intern, Research and Development Engineering, Summer](https://go.vansh.nyc/257) | Eaton | Burlington, Canada | 4 days ago |
-| [Software Engineering Intern - Research &amp; Development Engineering, Summer 2027](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | Burlington, ON, Canada | 4 days ago |
-| [Wealth Management Summer Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Royal Bank of Canada | Richmond Hill, ON, Canada | 5 days ago |
-| [Silicon Photonics &amp; Validation Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | Marvell | Ottawa, ON, Canada | 5 days ago |
-| [Design Verification Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) | Marvell | Ottawa, ON, Canada | 5 days ago |
-| [AI Intern, Summer](https://go.vansh.nyc/253) | IGM Financial | Canada | 5 days ago |
-| [Junior Data Analyst Co-op, Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | TechInsights | Ottawa, ON, Canada | 5 days ago |
-| [Junior Data Analyst Co-op, Winter](https://go.vansh.nyc/23T) | TechInsights | Ottawa, Canada | 5 days ago |
-| [Avionics Intern - Avionics, Spring 2027](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | 5 days ago |
-| [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada | 5 days ago |
-| [Embedded Systems Developer Intern, N/A](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Q-Block Computing | Ottawa, ON, Canada | 5 days ago |
-| [Global Markets Analyst Intern - Quantitative, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Bank of Montreal | Toronto, ON, Canada | 6 days ago |
-| [High Speed SerDes Logic Design Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Intel | Toronto, ON, Canada | 6 days ago |
-| [High Speed SerDes Logic Design Intern, Summer](https://go.vansh.nyc/23S) | Intel | Toronto, Canada | 6 days ago |
-| [AI &amp; Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | Toronto, ON, Canada | 6 days ago |
-| [Research &amp; Insights Co-op, Winter 2027, Summer 2027](https://boards.greenhouse.io/embed/job_app?token=8496320) | FanDuel | Toronto, ON, Canada | 6 days ago |
-| [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | 6 days ago |
+| [Summer Intern - Analytics, Summer 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | Yesterday |
+| [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | Yesterday |
+| [Embedded Software Engineering Intern, Summer](https://go.vansh.nyc/27O) | Kepler Communications Inc. | Toronto, Canada | Yesterday |
+| [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | Yesterday |
+| [Researcher, Digital Agents Intern, N/A](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | Huawei | Montreal, QC, Canada, Markham, ON, Canada | Yesterday |
+| [Impact Analyst Intern - Two positions available, Summer 2027](https://rallyassets.bamboohr.com/careers/77/) | Rally Assets | Toronto, ON, Canada | Yesterday |
+| [Financial Crimes Reporting Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
+| [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | Toronto, ON, Canada | 2 days ago |
+| [Data Analyst Intern, Summer 2027](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) | Sun Life | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2 days ago |
+| [Software Engineer Intern, Summer 2027](https://myjobs.adp.com/bessemer/job/5001244571500) | Bessemer Trust | Woodbridge Township, NJ | 2 days ago |
+| [Software Engineering Intern, Summer](https://go.vansh.nyc/27B) | Precision Drilling Corporation | Nisku, Canada | 2 days ago |
+| [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
+| [Credit Modeling Intern - Credit Modeling &amp; Methodology, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
+| [Credit Modeling &amp; Methodology Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
+| [GenAI Engineer Co-op, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
+| [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
+| [Software Engineering Intern, Research and Development Engineering, Summer](https://go.vansh.nyc/257) | Eaton | Burlington, Canada | 5 days ago |
+| [Software Engineering Intern - Research &amp; Development Engineering, Summer 2027](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | Burlington, ON, Canada | 5 days ago |
+| [Wealth Management Summer Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Royal Bank of Canada | Richmond Hill, ON, Canada | 6 days ago |
+| [Silicon Photonics &amp; Validation Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | Marvell | Ottawa, ON, Canada | 6 days ago |
+| [Design Verification Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) | Marvell | Ottawa, ON, Canada | 6 days ago |
+| [AI Intern, Summer](https://go.vansh.nyc/253) | IGM Financial | Canada | 6 days ago |
+| [Junior Data Analyst Co-op, Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | TechInsights | Ottawa, ON, Canada | 6 days ago |
+| [Junior Data Analyst Co-op, Winter](https://go.vansh.nyc/23T) | TechInsights | Ottawa, Canada | 6 days ago |
+| [Avionics Intern - Avionics, Spring 2027](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | 6 days ago |
+| [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada | 6 days ago |
+| [Embedded Systems Developer Intern, N/A](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Q-Block Computing | Ottawa, ON, Canada | 6 days ago |
+| [Global Markets Analyst Intern - Quantitative, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Bank of Montreal | Toronto, ON, Canada | 7 days ago |
+| [High Speed SerDes Logic Design Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Intel | Toronto, ON, Canada | 7 days ago |
+| [High Speed SerDes Logic Design Intern, Summer](https://go.vansh.nyc/23S) | Intel | Toronto, Canada | 7 days ago |
+| [AI &amp; Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
+| [Research &amp; Insights Co-op, Winter 2027, Summer 2027](https://boards.greenhouse.io/embed/job_app?token=8496320) | FanDuel | Toronto, ON, Canada | 7 days ago |
+| [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -90,15 +90,15 @@ _Updated Tuesday 22 December, 21:29 Toronto &middot; 11/13 sources healthy &midd
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 234 | ok |
-| Cohere \[ashby\] | 138 | ok |
+| Cohere \[ashby\] | 137 | ok |
 | Faire \[greenhouse\] | 67 | ok |
-| New-Grad-Positions \[tracker\] | 3040 | ok |
-| Summer2027-Internships \[tracker\] | 5177 | ok |
+| New-Grad-Positions \[tracker\] | 3025 | ok |
+| Summer2027-Internships \[tracker\] | 5148 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 24 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2973 | ok |
+| vansh-Summer2027 \[tracker\] | 2975 | ok |
 
 <!-- radar:listings:end -->
 
