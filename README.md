@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 24 December, 06:37 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Thursday 24 December, 13:50 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 6 AI/ML matches
 
@@ -45,7 +45,7 @@ _Updated Thursday 24 December, 06:37 Toronto &middot; 11/13 sources healthy &mid
 | [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 6 days ago |
 | [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | 7 days ago |
 
-### Loose &middot; 35 to review
+### Loose &middot; 33 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -82,8 +82,6 @@ _Updated Thursday 24 December, 06:37 Toronto &middot; 11/13 sources healthy &mid
 | [AI Intern, Summer](https://go.vansh.nyc/253) | IGM Financial | Canada | 7 days ago |
 | [Junior Data Analyst Co-op, Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | TechInsights | Ottawa, ON, Canada | 7 days ago |
 | [Junior Data Analyst Co-op, Winter](https://go.vansh.nyc/23T) | TechInsights | Ottawa, Canada | 7 days ago |
-| [Avionics Intern - Avionics, Spring 2027](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | 7 days ago |
-| [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada | 7 days ago |
 
 ### Sources
 
@@ -92,16 +90,16 @@ _Updated Thursday 24 December, 06:37 Toronto &middot; 11/13 sources healthy &mid
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 225 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Cohere \[ashby\] | 139 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3020 | ok |
-| Summer2027-Internships \[tracker\] | 5140 | ok |
-| Tenstorrent \[greenhouse\] | 139 | ok |
+| New-Grad-Positions \[tracker\] | 3018 | ok |
+| Summer2027-Internships \[tracker\] | 5146 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 24 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2990 | ok |
+| vansh-Summer2027 \[tracker\] | 2994 | ok |
 
 <!-- radar:listings:end -->
 
