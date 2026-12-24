@@ -32,27 +32,30 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Wednesday 23 December, 18:05 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Wednesday 23 December, 22:22 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 5 AI/ML matches
+### Strict &middot; 6 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
 | [Research Engineer Intern, Spring](https://go.vansh.nyc/28u) | Thomson Reuters | Toronto, Canada | Yesterday |
+| [AI Pioneer Intern, Summer](https://go.vansh.nyc/28E) | TD Synnex | Mississauga, Canada | Yesterday |
 | [AI Software Engineer Intern, Winter 2027](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Markham, ON, Canada | 3 days ago |
 | [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 3 days ago |
 | [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 5 days ago |
 | [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | 6 days ago |
 
-### Loose &middot; 38 to review
+### Loose &middot; 36 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Guidance, Navigation and Control Software Intern, Summer 2027](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) | Kepler Communications | Toronto, ON, Canada | **Today** |
 | [Guidance, Navigation and Control (GNC) Software Intern, Summer](https://go.vansh.nyc/28w) | Kepler Communications Inc. | Toronto, Canada | **Today** |
 | [Flight Software Engineer Intern, Summer 2027](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | Kepler Communications | Toronto, ON, Canada | **Today** |
 | [Summer Intern - Analytics, Summer 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | Yesterday |
 | [High Speed Serdes Design Validation PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | Intel | Toronto, ON, Canada | Yesterday |
 | [Technical Consulting Co-op Intern - Multiple Teams, Summer 2027](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | Yesterday |
+| [High Speed Serdes Analog Physical Design Layout PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) | Intel | Toronto, ON, Canada | Yesterday |
 | [Research Engineer Intern, Spring 2027](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) | Thomson Reuters | Toronto, ON, Canada | Yesterday |
 | [Business Analyst New Grad - Data &amp; Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | Yesterday |
 | [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | Yesterday |
@@ -82,10 +85,6 @@ _Updated Wednesday 23 December, 18:05 Toronto &middot; 11/13 sources healthy &mi
 | [Avionics Intern - Avionics, Spring 2027](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | 6 days ago |
 | [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada | 6 days ago |
 | [Embedded Systems Developer Intern, N/A](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Q-Block Computing | Ottawa, ON, Canada | 6 days ago |
-| [Global Markets Analyst Intern - Quantitative, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Bank of Montreal | Toronto, ON, Canada | 7 days ago |
-| [High Speed SerDes Logic Design Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Intel | Toronto, ON, Canada | 7 days ago |
-| [High Speed SerDes Logic Design Intern, Summer](https://go.vansh.nyc/23S) | Intel | Toronto, Canada | 7 days ago |
-| [AI &amp; Data Scientist Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -96,14 +95,14 @@ _Updated Wednesday 23 December, 18:05 Toronto &middot; 11/13 sources healthy &mi
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 225 | ok |
 | Cohere \[ashby\] | 139 | ok |
-| Faire \[greenhouse\] | 68 | ok |
-| New-Grad-Positions \[tracker\] | 3011 | ok |
-| Summer2027-Internships \[tracker\] | 5126 | ok |
+| Faire \[greenhouse\] | 69 | ok |
+| New-Grad-Positions \[tracker\] | 3017 | ok |
+| Summer2027-Internships \[tracker\] | 5146 | ok |
 | Tenstorrent \[greenhouse\] | 139 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 24 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2982 | ok |
+| vansh-Summer2027 \[tracker\] | 2989 | ok |
 
 <!-- radar:listings:end -->
 
