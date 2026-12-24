@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 24 December, 13:50 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Thursday 24 December, 18:31 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 6 AI/ML matches
 
@@ -45,10 +45,11 @@ _Updated Thursday 24 December, 13:50 Toronto &middot; 11/13 sources healthy &mid
 | [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 6 days ago |
 | [AI Engineer Intern, N/A](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Proofpoint | Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois | 7 days ago |
 
-### Loose &middot; 33 to review
+### Loose &middot; 31 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Software Developer Intern - Devops, Spring 2027](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | SOTI | Mississauga, ON, Canada | Yesterday |
 | [Guidance, Navigation and Control Software Intern, Summer 2027](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) | Kepler Communications | Toronto, ON, Canada | Yesterday |
 | [Guidance, Navigation and Control (GNC) Software Intern, Summer](https://go.vansh.nyc/28w) | Kepler Communications Inc. | Toronto, Canada | Yesterday |
 | [Flight Software Engineer Intern, Summer 2027](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | Kepler Communications | Toronto, ON, Canada | Yesterday |
@@ -79,9 +80,6 @@ _Updated Thursday 24 December, 13:50 Toronto &middot; 11/13 sources healthy &mid
 | [Wealth Management Summer Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Royal Bank of Canada | Richmond Hill, ON, Canada | 7 days ago |
 | [Silicon Photonics &amp; Validation Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | Marvell | Ottawa, ON, Canada | 7 days ago |
 | [Design Verification Intern, N/A](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) | Marvell | Ottawa, ON, Canada | 7 days ago |
-| [AI Intern, Summer](https://go.vansh.nyc/253) | IGM Financial | Canada | 7 days ago |
-| [Junior Data Analyst Co-op, Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | TechInsights | Ottawa, ON, Canada | 7 days ago |
-| [Junior Data Analyst Co-op, Winter](https://go.vansh.nyc/23T) | TechInsights | Ottawa, Canada | 7 days ago |
 
 ### Sources
 
@@ -91,15 +89,15 @@ _Updated Thursday 24 December, 13:50 Toronto &middot; 11/13 sources healthy &mid
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
-| Cohere \[ashby\] | 139 | ok |
+| Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3018 | ok |
-| Summer2027-Internships \[tracker\] | 5146 | ok |
+| New-Grad-Positions \[tracker\] | 3030 | ok |
+| Summer2027-Internships \[tracker\] | 5157 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Wealthsimple \[ashby\] | 24 | ok |
+| Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 2994 | ok |
+| vansh-Summer2027 \[tracker\] | 3006 | ok |
 
 <!-- radar:listings:end -->
 
