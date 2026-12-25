@@ -32,9 +32,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 25 December, 09:01 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 25 December, 14:54 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 5 AI/ML matches
+### Strict &middot; 4 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -42,12 +42,20 @@ _Updated Friday 25 December, 09:01 Toronto &middot; 11/13 sources healthy &middo
 | [AI Pioneer Intern, Summer](https://go.vansh.nyc/28E) | TD Synnex | Mississauga, Canada | 3 days ago |
 | [AI Software Engineer Intern, Winter 2027](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Markham, ON, Canada | 5 days ago |
 | [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
-| [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, ON, Canada | 7 days ago |
 
-### Loose &middot; 31 to review
+### Loose &middot; 38 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Research Analyst Co-op - Channel Performance, N/A](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Ipsos | Toronto, ON, Canada | **Today** |
+| [Digital Product and Delivery Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | IBM | Toronto, ON, Canada | **Today** |
+| [Data Services Developer Intern, Spring 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | IBM | Toronto, ON, Canada | **Today** |
+| [Microsoft Agentic AI Engineer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) | IBM | Toronto, ON, Canada | **Today** |
+| [Customer Experience Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) | IBM | Toronto, ON, Canada | **Today** |
+| [Data Services Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | IBM | Toronto, ON, Canada | **Today** |
+| [Federal Software Engineer Intern - Software Engineering, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | IBM | Ottawa, ON, Canada | **Today** |
+| [AI &amp; Automation Data Scientist Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | IBM | Toronto, ON, Canada | **Today** |
+| [Application Modernization Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) | IBM | Montreal, QC, Canada, Toronto, ON, Canada | **Today** |
 | [Student – Information Technology/GIS Intern, Summer 2027](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | Township of Springwater | Minesing, ON, Canada | **Today** |
 | [Full-Stack Developer Co-op, N/A](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) | Co-operators | Kitchener, ON, Canada | **Today** |
 | [Full-Stack Developer Co-op, Winter](https://go.vansh.nyc/29f) | Co-operators | Kitchener, Canada | **Today** |
@@ -77,8 +85,6 @@ _Updated Friday 25 December, 09:01 Toronto &middot; 11/13 sources healthy &middo
 | [Credit Modeling &amp; Methodology Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
 | [GenAI Engineer Co-op, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
 | [Quantitative Risk Intern - Group Risk Management, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
-| [Software Engineering Intern, Research and Development Engineering, Summer](https://go.vansh.nyc/257) | Eaton | Burlington, Canada | 7 days ago |
-| [Software Engineering Intern - Research &amp; Development Engineering, Summer 2027](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | Burlington, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -90,13 +96,13 @@ _Updated Friday 25 December, 09:01 Toronto &middot; 11/13 sources healthy &middo
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3034 | ok |
-| Summer2027-Internships \[tracker\] | 5145 | ok |
+| New-Grad-Positions \[tracker\] | 3089 | ok |
+| Summer2027-Internships \[tracker\] | 5263 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3013 | ok |
+| vansh-Summer2027 \[tracker\] | 3035 | ok |
 
 <!-- radar:listings:end -->
 
