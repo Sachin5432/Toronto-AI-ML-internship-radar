@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 26 December, 01:03 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Saturday 26 December, 08:17 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 4 AI/ML matches
 
@@ -43,10 +43,31 @@ _Updated Saturday 26 December, 01:03 Toronto &middot; 11/13 sources healthy &mid
 | [AI Software Engineer Intern, Winter 2027](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Markham, ON, Canada | 6 days ago |
 | [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 6 days ago |
 
-### Loose &middot; 54 to review
+### Loose &middot; 75 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Software Development &amp; Digital Transformation Intern, Winter 2027](https://jobs.voith.com/job/Hawkesbury,-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) | Voith | Hawkesbury, ON, Canada | **Today** |
+| [Linear Photonics Software Engineer Intern, Summer 2027](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech) | MACOM | Hamilton Township, NJ | **Today** |
+| [Software Engineering Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Software Engineering Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Software Engineer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Software Engineering Developer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Engineering Advanced Technology Intern, N/A](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Market Analyst Automotive Intern, Summer 2027](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Advanced Technology Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Energy Management Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Engineering Advanced Technology Intern - Advanced Technology Engineering, N/A](https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [Railcar Productivity Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) | Canadian National Railway | Canada | **Today** |
+| [GIS Analyst Co-op, Summer 2027](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | Toronto, ON, Canada | **Today** |
+| [Software Engineer Intern, Spring 2027](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | Lincoln Electric | Hamilton, ON, Canada | **Today** |
 | [Student Geographic Information Systems Intern - GIS, Summer 2027](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) | Municipality of Chatham-Kent | Chatham-Kent, ON, Canada | Yesterday |
 | [Summer Student - 911 Verification Intern - Verification, Summer 2027](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) | District Municipality of Muskoka | Bracebridge, ON, Canada | Yesterday |
 | [Praticien en ingénierie Intern - Eai&amp;D, Ingénierie, Summer 2027](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | Yesterday |
@@ -112,13 +133,13 @@ _Updated Saturday 26 December, 01:03 Toronto &middot; 11/13 sources healthy &mid
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3151 | ok |
-| Summer2027-Internships \[tracker\] | 5344 | ok |
+| New-Grad-Positions \[tracker\] | 3243 | ok |
+| Summer2027-Internships \[tracker\] | 5576 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3060 | ok |
+| vansh-Summer2027 \[tracker\] | 3059 | ok |
 
 <!-- radar:listings:end -->
 
