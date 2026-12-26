@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 25 December, 14:54 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 25 December, 19:08 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 4 AI/ML matches
 
@@ -43,10 +43,26 @@ _Updated Friday 25 December, 14:54 Toronto &middot; 11/13 sources healthy &middo
 | [AI Software Engineer Intern, Winter 2027](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Markham, ON, Canada | 5 days ago |
 | [Data Engineer New Grad](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) | Royal Bank of Canada | Toronto, ON, Canada | 5 days ago |
 
-### Loose &middot; 38 to review
+### Loose &middot; 54 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Student Geographic Information Systems Intern - GIS, Summer 2027](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) | Municipality of Chatham-Kent | Chatham-Kent, ON, Canada | **Today** |
+| [Summer Student - 911 Verification Intern - Verification, Summer 2027](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) | District Municipality of Muskoka | Bracebridge, ON, Canada | **Today** |
+| [Praticien en ingénierie Intern - Eai&amp;D, Ingénierie, Summer 2027](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | **Today** |
+| [Tech &amp; Transformation Co-op/Intern - Engineering, Winter 2027](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | **Today** |
+| [Tech &amp; Transformation Co-op, Engineering, Winter](https://go.vansh.nyc/29V) | Deloitte | Montreal, Canada, Toronto, Canada | **Today** |
+| [Analyst Intern - Analytic Insights, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | **Today** |
+| [Analyst Intern, Analytic Insights, Summer](https://go.vansh.nyc/29T) | Deloitte | Toronto, Canada | **Today** |
+| [Analyst Intern - Regulatory &amp; Compliance Data &amp; Technology Enablement, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | **Today** |
+| [Tech &amp; Transformation New Grad - Engineering](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | **Today** |
+| [Engineering New Grad - EAI&amp;D](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | **Today** |
+| [Analyst Intern - Financial Engineering &amp; Modeling, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Deloitte | Toronto, ON, Canada | **Today** |
+| [Analyst Intern, Financial Engineering &amp; Modeling, Summer](https://go.vansh.nyc/29S) | Deloitte | Toronto, Canada | **Today** |
+| [Software Engineer Intern - Innovation CoE, N/A](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors) | Deloitte | Toronto, ON, Canada | **Today** |
+| [Software Developer Intern, Summer 2027](https://autodesk.eightfold.ai/careers/job/1443153772173) | Autodesk | Toronto, ON, Canada | **Today** |
+| [Software Developer Intern, Summer](https://go.vansh.nyc/29H) | Autodesk | Toronto, Canada | **Today** |
+| [Product Management Intern - Manufacturing, Winter 2027](https://autodesk.eightfold.ai/careers/job/1443154162149) | Autodesk | Toronto, ON, Canada | **Today** |
 | [Research Analyst Co-op - Channel Performance, N/A](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Ipsos | Toronto, ON, Canada | **Today** |
 | [Digital Product and Delivery Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | IBM | Toronto, ON, Canada | **Today** |
 | [Data Services Developer Intern, Spring 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | IBM | Toronto, ON, Canada | **Today** |
@@ -96,13 +112,13 @@ _Updated Friday 25 December, 14:54 Toronto &middot; 11/13 sources healthy &middo
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3089 | ok |
-| Summer2027-Internships \[tracker\] | 5263 | ok |
+| New-Grad-Positions \[tracker\] | 3152 | ok |
+| Summer2027-Internships \[tracker\] | 5343 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3035 | ok |
+| vansh-Summer2027 \[tracker\] | 3054 | ok |
 
 <!-- radar:listings:end -->
 
