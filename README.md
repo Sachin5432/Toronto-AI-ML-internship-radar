@@ -32,14 +32,15 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 26 December, 13:13 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Saturday 26 December, 16:59 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 8 AI/ML matches
+### Strict &middot; 9 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
 | [AI &amp; ML Developer Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | Trench Group | Scarborough, ON, Canada | **Today** |
 | [AI &amp; Robotics Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | Trench Group | Scarborough, ON, Canada | **Today** |
+| [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | **Today** |
 | [Artificial Intelligence &amp; Machine Learning Intern - Applied Sciences, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) | Trench Group | Scarborough, ON, Canada | **Today** |
 | [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | **Today** |
 | [Research Engineer Intern, Spring](https://go.vansh.nyc/28u) | Thomson Reuters | Toronto, Canada | 4 days ago |
@@ -145,13 +146,13 @@ _Updated Saturday 26 December, 13:13 Toronto &middot; 11/13 sources healthy &mid
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3375 | ok |
-| Summer2027-Internships \[tracker\] | 5676 | ok |
+| New-Grad-Positions \[tracker\] | 3384 | ok |
+| Summer2027-Internships \[tracker\] | 5701 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3098 | ok |
+| vansh-Summer2027 \[tracker\] | 3109 | ok |
 
 <!-- radar:listings:end -->
 
