@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 27 December, 11:18 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Sunday 27 December, 16:28 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 9 AI/ML matches
 
@@ -152,7 +152,7 @@ _Updated Sunday 27 December, 11:18 Toronto &middot; 11/13 sources healthy &middo
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3118 | ok |
+| vansh-Summer2027 \[tracker\] | 3121 | ok |
 
 <!-- radar:listings:end -->
 
