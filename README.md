@@ -32,12 +32,16 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Tuesday 29 December, 07:41 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Tuesday 29 December, 15:49 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 9 AI/ML matches
+### Strict &middot; 12 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
 | [Postdoctoral Research Intern - Reinforcement Learning and Vision, N/A](https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Hamilton-Stagiaire-de-recherche-postdoctorale,-Apprentissage-par-renforcement-et-la-vision-ON/596863917/?ats=successfactors) | National Research Council Canada | Hamilton, ON, Canada | Yesterday |
 | [Postdoctoral Research Intern - Uncertainty Quantification in Large Language Models, N/A](https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Stagiaire-postdoctorale-Quantification-d'incertitude-dans-les-grands-mod%C3%A8les-de-langages-ON/607413417/?ats=successfactors) | National Research Council Canada | Ottawa, ON, Canada | Yesterday |
 | [AI &amp; ML Developer Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | Trench Group | Scarborough, ON, Canada | 3 days ago |
@@ -46,12 +50,28 @@ _Updated Tuesday 29 December, 07:41 Toronto &middot; 11/13 sources healthy &midd
 | [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | 3 days ago |
 | [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | 3 days ago |
 | [Research Engineer Intern, Spring](https://go.vansh.nyc/28u) | Thomson Reuters | Toronto, Canada | 7 days ago |
-| [AI Pioneer Intern, Summer](https://go.vansh.nyc/28E) | TD Synnex | Mississauga, Canada | 7 days ago |
 
-### Loose &middot; 100 to review
+### Loose &middot; 114 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Digital Intern Co-op, N/A](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) | Turner &amp; Townsend | Toronto, ON, Canada | **Today** |
+| [Digital Co-op, Summer](https://go.vansh.nyc/2cw) | Turner &amp; Townsend | Toronto, Canada | **Today** |
+| [Integrated Software Co-op, Spring 2027](https://ridgetech.bamboohr.com/careers/112/) | RidgeTech Automation | Cambridge, ON, Canada | **Today** |
+| [Integrated Software Co-op, Spring](https://go.vansh.nyc/2ct) | RidgeTech Automation | Cambridge, Canada | **Today** |
+| [Systems Developer Intern - Digital Technology, N/A](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) | Co-operators | Guelph, ON, Canada | **Today** |
+| [Systems Developer Intern, Digital Technology, Summer](https://go.vansh.nyc/2cs) | Co-operators | Guelph, Canada | **Today** |
+| [Data Analyst Intern - Capital Market Finance, Summer 2027](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) | OMERS | Toronto, ON, Canada | Yesterday |
+| [Full-Stack Developer Intern, Summer 2027](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) | OMERS | Toronto, ON, Canada | Yesterday |
+| [Investment Data Operations Analyst Intern, Summer 2027](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | OMERS | Toronto, ON, Canada | Yesterday |
+| [Data Engineering Student Intern - Analytics &amp; AI, 8 Months, Summer 2027](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) | OMERS | Toronto, ON, Canada | Yesterday |
+| [Software Engineer Co-op, Summer 2027](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) | OMERS | Toronto, ON, Canada | Yesterday |
+| [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Science Analyst Co-op Intern - Audit AI &amp; Analytics, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Data Science Analyst Co-op Intern - Audit AI &amp; Analytics, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
 | [Content Intern, Summer 2027](https://marsdd.bamboohr.com/careers/141/) | MaRS Discovery District | Toronto, ON, Canada | Yesterday |
 | [Product and Strategy Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
 | [Digital Customer Experience Student Intern, Summer 2027](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Canadian Tire | Oakville, ON, Canada | 2 days ago |
@@ -149,9 +169,6 @@ _Updated Tuesday 29 December, 07:41 Toronto &middot; 11/13 sources healthy &midd
 | [Business Analyst New Grad - Data &amp; Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
 | [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | 7 days ago |
 | [Embedded Software Engineering Intern, Summer](https://go.vansh.nyc/27O) | Kepler Communications Inc. | Toronto, Canada | 7 days ago |
-| [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | 7 days ago |
-| [Researcher, Digital Agents Intern, N/A](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | Huawei | Montreal, QC, Canada, Markham, ON, Canada | 7 days ago |
-| [Impact Analyst Intern - Two positions available, Summer 2027](https://rallyassets.bamboohr.com/careers/77/) | Rally Assets | Toronto, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -161,15 +178,15 @@ _Updated Tuesday 29 December, 07:41 Toronto &middot; 11/13 sources healthy &midd
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 265 | ok |
-| Cohere \[ashby\] | 141 | ok |
+| Cohere \[ashby\] | 140 | ok |
 | Faire \[greenhouse\] | 69 | ok |
 | New-Grad-Positions \[tracker\] | 3495 | ok |
-| Summer2027-Internships \[tracker\] | 5827 | ok |
+| Summer2027-Internships \[tracker\] | 5836 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Wealthsimple \[ashby\] | 26 | ok |
+| Wealthsimple \[ashby\] | 27 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3157 | ok |
+| vansh-Summer2027 \[tracker\] | 3168 | ok |
 
 <!-- radar:listings:end -->
 
