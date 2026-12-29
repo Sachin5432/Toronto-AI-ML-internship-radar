@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Monday 28 December, 15:51 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Monday 28 December, 22:44 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 9 AI/ML matches
 
@@ -48,7 +48,7 @@ _Updated Monday 28 December, 15:51 Toronto &middot; 11/13 sources healthy &middo
 | [Research Engineer Intern, Spring](https://go.vansh.nyc/28u) | Thomson Reuters | Toronto, Canada | 6 days ago |
 | [AI Pioneer Intern, Summer](https://go.vansh.nyc/28E) | TD Synnex | Mississauga, Canada | 6 days ago |
 
-### Loose &middot; 105 to review
+### Loose &middot; 100 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -152,11 +152,6 @@ _Updated Monday 28 December, 15:51 Toronto &middot; 11/13 sources healthy &middo
 | [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | 6 days ago |
 | [Researcher, Digital Agents Intern, N/A](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | Huawei | Montreal, QC, Canada, Markham, ON, Canada | 6 days ago |
 | [Impact Analyst Intern - Two positions available, Summer 2027](https://rallyassets.bamboohr.com/careers/77/) | Rally Assets | Toronto, ON, Canada | 6 days ago |
-| [Financial Crimes Reporting Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | Toronto, ON, Canada | 7 days ago |
-| [Data Analyst Intern, Summer 2027](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) | Sun Life | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 7 days ago |
-| [Software Engineer Intern, Summer 2027](https://myjobs.adp.com/bessemer/job/5001244571500) | Bessemer Trust | Woodbridge Township, NJ | 7 days ago |
-| [Linear Photonics Software Engineering Intern, Summer](https://go.vansh.nyc/28r) | MACOM | Hamilton Township, NJ | 7 days ago |
 
 ### Sources
 
@@ -165,16 +160,16 @@ _Updated Monday 28 December, 15:51 Toronto &middot; 11/13 sources healthy &middo
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 239 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 265 | ok |
 | Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3454 | ok |
-| Summer2027-Internships \[tracker\] | 5809 | ok |
+| New-Grad-Positions \[tracker\] | 3504 | ok |
+| Summer2027-Internships \[tracker\] | 5834 | ok |
 | Tenstorrent \[greenhouse\] | 139 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3143 | ok |
+| vansh-Summer2027 \[tracker\] | 3158 | ok |
 
 <!-- radar:listings:end -->
 
