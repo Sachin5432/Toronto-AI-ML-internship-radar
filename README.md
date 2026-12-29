@@ -32,126 +32,126 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Monday 28 December, 22:44 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Tuesday 29 December, 07:41 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 9 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
-| [Postdoctoral Research Intern - Reinforcement Learning and Vision, N/A](https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Hamilton-Stagiaire-de-recherche-postdoctorale,-Apprentissage-par-renforcement-et-la-vision-ON/596863917/?ats=successfactors) | National Research Council Canada | Hamilton, ON, Canada | **Today** |
-| [Postdoctoral Research Intern - Uncertainty Quantification in Large Language Models, N/A](https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Stagiaire-postdoctorale-Quantification-d'incertitude-dans-les-grands-mod%C3%A8les-de-langages-ON/607413417/?ats=successfactors) | National Research Council Canada | Ottawa, ON, Canada | **Today** |
-| [AI &amp; ML Developer Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | Trench Group | Scarborough, ON, Canada | 2 days ago |
-| [AI &amp; Robotics Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | Trench Group | Scarborough, ON, Canada | 2 days ago |
-| [Artificial Intelligence &amp; Machine Learning Intern - Applied Sciences, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) | Trench Group | Scarborough, ON, Canada | 2 days ago |
-| [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | 2 days ago |
-| [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | 2 days ago |
-| [Research Engineer Intern, Spring](https://go.vansh.nyc/28u) | Thomson Reuters | Toronto, Canada | 6 days ago |
-| [AI Pioneer Intern, Summer](https://go.vansh.nyc/28E) | TD Synnex | Mississauga, Canada | 6 days ago |
+| [Postdoctoral Research Intern - Reinforcement Learning and Vision, N/A](https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Hamilton-Stagiaire-de-recherche-postdoctorale,-Apprentissage-par-renforcement-et-la-vision-ON/596863917/?ats=successfactors) | National Research Council Canada | Hamilton, ON, Canada | Yesterday |
+| [Postdoctoral Research Intern - Uncertainty Quantification in Large Language Models, N/A](https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Stagiaire-postdoctorale-Quantification-d'incertitude-dans-les-grands-mod%C3%A8les-de-langages-ON/607413417/?ats=successfactors) | National Research Council Canada | Ottawa, ON, Canada | Yesterday |
+| [AI &amp; ML Developer Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | Trench Group | Scarborough, ON, Canada | 3 days ago |
+| [AI &amp; Robotics Intern, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | Trench Group | Scarborough, ON, Canada | 3 days ago |
+| [Artificial Intelligence &amp; Machine Learning Intern - Applied Sciences, N/A](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) | Trench Group | Scarborough, ON, Canada | 3 days ago |
+| [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | 3 days ago |
+| [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | 3 days ago |
+| [Research Engineer Intern, Spring](https://go.vansh.nyc/28u) | Thomson Reuters | Toronto, Canada | 7 days ago |
+| [AI Pioneer Intern, Summer](https://go.vansh.nyc/28E) | TD Synnex | Mississauga, Canada | 7 days ago |
 
 ### Loose &middot; 100 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
-| [Content Intern, Summer 2027](https://marsdd.bamboohr.com/careers/141/) | MaRS Discovery District | Toronto, ON, Canada | **Today** |
-| [Product and Strategy Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Digital Customer Experience Student Intern, Summer 2027](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Canadian Tire | Oakville, ON, Canada | Yesterday |
-| [Product Associate Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Agile Center of Excellence Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Business Analyst Co-op Intern - Summer 2027, 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Cloud Business &amp; Strategy Analytics Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Junior Mainframe Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Data Scientist Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Data Scientist Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Business Analyst Co-op Intern - Summer 2027, 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Product Associate Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-3) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Junior Mainframe Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Cloud Business &amp; Strategy Analytics Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Product and Strategy Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Agile Center of Excellence Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
-| [Data Science Intern - Elevate, Summer 2027](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | Simon-Kucher | Toronto, ON, Canada | 2 days ago |
-| [Engineer Intern, N/A](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | Remote in Canada | 2 days ago |
-| [Data Science &amp; AI Intern, Quality, Winter](https://go.vansh.nyc/2at) | Alstom | St-Bruno-de-Montarville, Canada | 2 days ago |
-| [Software Development &amp; Digital Transformation Intern, Winter 2027](https://jobs.voith.com/job/Hawkesbury,-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) | Voith | Hawkesbury, ON, Canada | 2 days ago |
-| [Linear Photonics Software Engineer Intern, Summer 2027](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech) | MACOM | Hamilton Township, NJ | 2 days ago |
-| [Rig Automation Software Engineer Intern, Summer](https://go.vansh.nyc/2ap) | Precision Drilling Corporation | Nisku, Canada | 2 days ago |
-| [Software Engineering Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Software Engineering Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Software Engineer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Software Engineering Developer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Software Engineering Developer Intern, Summer](https://go.vansh.nyc/2aj) | Canadian National Railway | Canada | 2 days ago |
-| [Software Engineer Intern, Summer](https://go.vansh.nyc/2ak) | Canadian National Railway | Canada | 2 days ago |
-| [Onboard and Network Developer Intern, Summer](https://go.vansh.nyc/2al) | Canadian National Railway | Canada | 2 days ago |
-| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Engineering Advanced Technology Intern, N/A](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Market Analyst Automotive Intern, Summer 2027](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Advanced Technology Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Energy Management Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Engineering Advanced Technology Intern - Advanced Technology Engineering, N/A](https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [Railcar Productivity Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) | Canadian National Railway | Canada | 2 days ago |
-| [GIS Analyst Co-op, Summer 2027](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | Toronto, ON, Canada | 2 days ago |
-| [Software Engineer Intern, Spring 2027](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | Lincoln Electric | Hamilton, ON, Canada | 2 days ago |
-| [Software Engineer Intern, Spring](https://go.vansh.nyc/2ah) | Lincoln Electric | Hamilton, Canada | 2 days ago |
-| [Student Geographic Information Systems Intern - GIS, Summer 2027](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) | Municipality of Chatham-Kent | Chatham-Kent, ON, Canada | 3 days ago |
-| [Summer Student - 911 Verification Intern - Verification, Summer 2027](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) | District Municipality of Muskoka | Bracebridge, ON, Canada | 3 days ago |
-| [Praticien en ingénierie Intern - Eai&amp;D, Ingénierie, Summer 2027](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | 3 days ago |
-| [Tech &amp; Transformation Co-op/Intern - Engineering, Winter 2027](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | 3 days ago |
-| [Tech &amp; Transformation Co-op, Engineering, Winter](https://go.vansh.nyc/29V) | Deloitte | Montreal, Canada, Toronto, Canada | 3 days ago |
-| [Analyst Intern - Analytic Insights, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 3 days ago |
-| [Analyst Intern, Analytic Insights, Summer](https://go.vansh.nyc/29T) | Deloitte | Toronto, Canada | 3 days ago |
-| [Analyst Intern - Regulatory &amp; Compliance Data &amp; Technology Enablement, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 3 days ago |
-| [Tech &amp; Transformation New Grad - Engineering](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | 3 days ago |
-| [Engineering New Grad - EAI&amp;D](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | 3 days ago |
-| [Analyst Intern - Financial Engineering &amp; Modeling, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 3 days ago |
-| [Analyst Intern, Financial Engineering &amp; Modeling, Summer](https://go.vansh.nyc/29S) | Deloitte | Toronto, Canada | 3 days ago |
-| [Software Engineer Intern - Innovation CoE, N/A](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 3 days ago |
-| [Software Developer Intern, Summer 2027](https://autodesk.eightfold.ai/careers/job/1443153772173) | Autodesk | Toronto, ON, Canada | 3 days ago |
-| [Software Developer Intern, Summer](https://go.vansh.nyc/29H) | Autodesk | Toronto, Canada | 3 days ago |
-| [Product Management Intern - Manufacturing, Winter 2027](https://autodesk.eightfold.ai/careers/job/1443154162149) | Autodesk | Toronto, ON, Canada | 3 days ago |
-| [Research Analyst Co-op - Channel Performance, N/A](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Ipsos | Toronto, ON, Canada | 3 days ago |
-| [Digital Product and Delivery Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | IBM | Toronto, ON, Canada | 3 days ago |
-| [Data Services Developer Intern, Spring 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | IBM | Toronto, ON, Canada | 3 days ago |
-| [Microsoft Agentic AI Engineer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) | IBM | Toronto, ON, Canada | 3 days ago |
-| [Customer Experience Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) | IBM | Toronto, ON, Canada | 3 days ago |
-| [Data Services Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | IBM | Toronto, ON, Canada | 3 days ago |
-| [Federal Software Engineer Intern - Software Engineering, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | IBM | Ottawa, ON, Canada | 3 days ago |
-| [AI &amp; Automation Data Scientist Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | IBM | Toronto, ON, Canada | 3 days ago |
-| [Application Modernization Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) | IBM | Montreal, QC, Canada, Toronto, ON, Canada | 3 days ago |
-| [Student – Information Technology/GIS Intern, Summer 2027](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | Township of Springwater | Minesing, ON, Canada | 3 days ago |
-| [Full-Stack Developer Co-op, N/A](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) | Co-operators | Kitchener, ON, Canada | 3 days ago |
-| [Full-Stack Developer Co-op, Winter](https://go.vansh.nyc/29f) | Co-operators | Kitchener, Canada | 3 days ago |
-| [Software Developer Intern - Devops, Spring 2027](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | SOTI | Mississauga, ON, Canada | 5 days ago |
-| [Guidance, Navigation and Control Software Intern, Summer 2027](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) | Kepler Communications | Toronto, ON, Canada | 5 days ago |
-| [Guidance, Navigation and Control (GNC) Software Intern, Summer](https://go.vansh.nyc/28w) | Kepler Communications Inc. | Toronto, Canada | 5 days ago |
-| [Flight Software Engineer Intern, Summer 2027](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | Kepler Communications | Toronto, ON, Canada | 5 days ago |
-| [Summer Intern - Analytics, Summer 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | 6 days ago |
-| [High Speed Serdes Design Validation PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | Intel | Toronto, ON, Canada | 6 days ago |
-| [Technical Consulting Co-op Intern - Multiple Teams, Summer 2027](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 6 days ago |
-| [High Speed Serdes Analog Physical Design Layout PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) | Intel | Toronto, ON, Canada | 6 days ago |
-| [Research Engineer Intern, Spring 2027](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) | Thomson Reuters | Toronto, ON, Canada | 6 days ago |
-| [Business Analyst New Grad - Data &amp; Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 6 days ago |
-| [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | 6 days ago |
-| [Embedded Software Engineering Intern, Summer](https://go.vansh.nyc/27O) | Kepler Communications Inc. | Toronto, Canada | 6 days ago |
-| [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | 6 days ago |
-| [Researcher, Digital Agents Intern, N/A](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | Huawei | Montreal, QC, Canada, Markham, ON, Canada | 6 days ago |
-| [Impact Analyst Intern - Two positions available, Summer 2027](https://rallyassets.bamboohr.com/careers/77/) | Rally Assets | Toronto, ON, Canada | 6 days ago |
+| [Content Intern, Summer 2027](https://marsdd.bamboohr.com/careers/141/) | MaRS Discovery District | Toronto, ON, Canada | Yesterday |
+| [Product and Strategy Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Digital Customer Experience Student Intern, Summer 2027](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Canadian Tire | Oakville, ON, Canada | 2 days ago |
+| [Product Associate Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Agile Center of Excellence Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Business Analyst Co-op Intern - Summer 2027, 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Cloud Business &amp; Strategy Analytics Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Junior Mainframe Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Data Scientist Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Data Scientist Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Business Analyst Co-op Intern - Summer 2027, 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Junior Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Product Associate Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-3) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Junior Mainframe Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Cloud Business &amp; Strategy Analytics Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Software Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Product and Strategy Intern Co-op, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Agile Center of Excellence Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
+| [Data Science Intern - Elevate, Summer 2027](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | Simon-Kucher | Toronto, ON, Canada | 3 days ago |
+| [Engineer Intern, N/A](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | Remote in Canada | 3 days ago |
+| [Data Science &amp; AI Intern, Quality, Winter](https://go.vansh.nyc/2at) | Alstom | St-Bruno-de-Montarville, Canada | 3 days ago |
+| [Software Development &amp; Digital Transformation Intern, Winter 2027](https://jobs.voith.com/job/Hawkesbury,-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) | Voith | Hawkesbury, ON, Canada | 3 days ago |
+| [Linear Photonics Software Engineer Intern, Summer 2027](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech) | MACOM | Hamilton Township, NJ | 3 days ago |
+| [Rig Automation Software Engineer Intern, Summer](https://go.vansh.nyc/2ap) | Precision Drilling Corporation | Nisku, Canada | 3 days ago |
+| [Software Engineering Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Software Engineering Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Software Engineer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Software Engineering Developer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Software Engineering Developer Intern, Summer](https://go.vansh.nyc/2aj) | Canadian National Railway | Canada | 3 days ago |
+| [Software Engineer Intern, Summer](https://go.vansh.nyc/2ak) | Canadian National Railway | Canada | 3 days ago |
+| [Onboard and Network Developer Intern, Summer](https://go.vansh.nyc/2al) | Canadian National Railway | Canada | 3 days ago |
+| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Engineering Advanced Technology Intern, N/A](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Market Analyst Automotive Intern, Summer 2027](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Advanced Technology Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Energy Management Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Engineering Advanced Technology Intern - Advanced Technology Engineering, N/A](https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [Railcar Productivity Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) | Canadian National Railway | Canada | 3 days ago |
+| [GIS Analyst Co-op, Summer 2027](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | Toronto, ON, Canada | 3 days ago |
+| [Software Engineer Intern, Spring 2027](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | Lincoln Electric | Hamilton, ON, Canada | 3 days ago |
+| [Software Engineer Intern, Spring](https://go.vansh.nyc/2ah) | Lincoln Electric | Hamilton, Canada | 3 days ago |
+| [Student Geographic Information Systems Intern - GIS, Summer 2027](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) | Municipality of Chatham-Kent | Chatham-Kent, ON, Canada | 4 days ago |
+| [Summer Student - 911 Verification Intern - Verification, Summer 2027](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) | District Municipality of Muskoka | Bracebridge, ON, Canada | 4 days ago |
+| [Praticien en ingénierie Intern - Eai&amp;D, Ingénierie, Summer 2027](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | 4 days ago |
+| [Tech &amp; Transformation Co-op/Intern - Engineering, Winter 2027](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada | 4 days ago |
+| [Tech &amp; Transformation Co-op, Engineering, Winter](https://go.vansh.nyc/29V) | Deloitte | Montreal, Canada, Toronto, Canada | 4 days ago |
+| [Analyst Intern - Analytic Insights, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 4 days ago |
+| [Analyst Intern, Analytic Insights, Summer](https://go.vansh.nyc/29T) | Deloitte | Toronto, Canada | 4 days ago |
+| [Analyst Intern - Regulatory &amp; Compliance Data &amp; Technology Enablement, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 4 days ago |
+| [Tech &amp; Transformation New Grad - Engineering](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | 4 days ago |
+| [Engineering New Grad - EAI&amp;D](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) | Deloitte | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | 4 days ago |
+| [Analyst Intern - Financial Engineering &amp; Modeling, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 4 days ago |
+| [Analyst Intern, Financial Engineering &amp; Modeling, Summer](https://go.vansh.nyc/29S) | Deloitte | Toronto, Canada | 4 days ago |
+| [Software Engineer Intern - Innovation CoE, N/A](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 4 days ago |
+| [Software Developer Intern, Summer 2027](https://autodesk.eightfold.ai/careers/job/1443153772173) | Autodesk | Toronto, ON, Canada | 4 days ago |
+| [Software Developer Intern, Summer](https://go.vansh.nyc/29H) | Autodesk | Toronto, Canada | 4 days ago |
+| [Product Management Intern - Manufacturing, Winter 2027](https://autodesk.eightfold.ai/careers/job/1443154162149) | Autodesk | Toronto, ON, Canada | 4 days ago |
+| [Research Analyst Co-op - Channel Performance, N/A](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Ipsos | Toronto, ON, Canada | 4 days ago |
+| [Digital Product and Delivery Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | IBM | Toronto, ON, Canada | 4 days ago |
+| [Data Services Developer Intern, Spring 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | IBM | Toronto, ON, Canada | 4 days ago |
+| [Microsoft Agentic AI Engineer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) | IBM | Toronto, ON, Canada | 4 days ago |
+| [Customer Experience Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) | IBM | Toronto, ON, Canada | 4 days ago |
+| [Data Services Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | IBM | Toronto, ON, Canada | 4 days ago |
+| [Federal Software Engineer Intern - Software Engineering, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | IBM | Ottawa, ON, Canada | 4 days ago |
+| [AI &amp; Automation Data Scientist Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | IBM | Toronto, ON, Canada | 4 days ago |
+| [Application Modernization Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) | IBM | Montreal, QC, Canada, Toronto, ON, Canada | 4 days ago |
+| [Student – Information Technology/GIS Intern, Summer 2027](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | Township of Springwater | Minesing, ON, Canada | 4 days ago |
+| [Full-Stack Developer Co-op, N/A](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) | Co-operators | Kitchener, ON, Canada | 4 days ago |
+| [Full-Stack Developer Co-op, Winter](https://go.vansh.nyc/29f) | Co-operators | Kitchener, Canada | 4 days ago |
+| [Software Developer Intern - Devops, Spring 2027](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | SOTI | Mississauga, ON, Canada | 6 days ago |
+| [Guidance, Navigation and Control Software Intern, Summer 2027](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) | Kepler Communications | Toronto, ON, Canada | 6 days ago |
+| [Guidance, Navigation and Control (GNC) Software Intern, Summer](https://go.vansh.nyc/28w) | Kepler Communications Inc. | Toronto, Canada | 6 days ago |
+| [Flight Software Engineer Intern, Summer 2027](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | Kepler Communications | Toronto, ON, Canada | 6 days ago |
+| [Summer Intern - Analytics, Summer 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | 7 days ago |
+| [High Speed Serdes Design Validation PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | Intel | Toronto, ON, Canada | 7 days ago |
+| [Technical Consulting Co-op Intern - Multiple Teams, Summer 2027](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
+| [High Speed Serdes Analog Physical Design Layout PEY Intern, N/A](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) | Intel | Toronto, ON, Canada | 7 days ago |
+| [Research Engineer Intern, Spring 2027](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) | Thomson Reuters | Toronto, ON, Canada | 7 days ago |
+| [Business Analyst New Grad - Data &amp; Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 7 days ago |
+| [Embedded Software Engineer Intern, Spring 2027](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) | Kepler Communications | Toronto, ON, Canada | 7 days ago |
+| [Embedded Software Engineering Intern, Summer](https://go.vansh.nyc/27O) | Kepler Communications Inc. | Toronto, Canada | 7 days ago |
+| [Junior AgInt Specialist Intern, N/A](https://gvf.bamboohr.com/careers/251/) | GVF Group | Cambridge, ON, Canada | 7 days ago |
+| [Researcher, Digital Agents Intern, N/A](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | Huawei | Montreal, QC, Canada, Markham, ON, Canada | 7 days ago |
+| [Impact Analyst Intern - Two positions available, Summer 2027](https://rallyassets.bamboohr.com/careers/77/) | Rally Assets | Toronto, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -163,13 +163,13 @@ _Updated Monday 28 December, 22:44 Toronto &middot; 11/13 sources healthy &middo
 | Canadian-Tech-Internships-2027 \[tracker\] | 265 | ok |
 | Cohere \[ashby\] | 141 | ok |
 | Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3504 | ok |
-| Summer2027-Internships \[tracker\] | 5834 | ok |
-| Tenstorrent \[greenhouse\] | 139 | ok |
+| New-Grad-Positions \[tracker\] | 3495 | ok |
+| Summer2027-Internships \[tracker\] | 5827 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 26 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3158 | ok |
+| vansh-Summer2027 \[tracker\] | 3157 | ok |
 
 <!-- radar:listings:end -->
 
