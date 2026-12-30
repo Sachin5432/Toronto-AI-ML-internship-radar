@@ -32,12 +32,13 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Wednesday 30 December, 12:42 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Wednesday 30 December, 18:41 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
-### Strict &middot; 11 AI/ML matches
+### Strict &middot; 12 AI/ML matches
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Data Engineer Intern, N/A](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) | Royal Bank of Canada | Toronto, ON, Canada | Yesterday |
 | [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
 | [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
 | [Data Science Analyst New Grad - Audit AI &amp; Analytics](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
@@ -54,7 +55,9 @@ _Updated Wednesday 30 December, 12:42 Toronto &middot; 11/13 sources healthy &mi
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Applications Engineer Co-op, N/A](https://job-boards.greenhouse.io/sitimecorporation/jobs/4567390009) | SiTime | Ottawa, ON, Canada | **Today** |
 | [Business Analyst Co-op Intern - Data and Change Management, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
+| [Business Analyst Co-op Intern - Data and Change Management, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196) | Bank of Montreal | Toronto, ON, Canada | Yesterday |
 | [Digital Intern Co-op, N/A](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) | Turner &amp; Townsend | Toronto, ON, Canada | Yesterday |
 | [Digital Co-op, Summer](https://go.vansh.nyc/2cw) | Turner &amp; Townsend | Toronto, Canada | Yesterday |
 | [Integrated Software Co-op, Spring 2027](https://ridgetech.bamboohr.com/careers/112/) | RidgeTech Automation | Cambridge, ON, Canada | Yesterday |
@@ -158,8 +161,6 @@ _Updated Wednesday 30 December, 12:42 Toronto &middot; 11/13 sources healthy &mi
 | [Full-Stack Developer Co-op, N/A](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) | Co-operators | Kitchener, ON, Canada | 5 days ago |
 | [Full-Stack Developer Co-op, Winter](https://go.vansh.nyc/29f) | Co-operators | Kitchener, Canada | 5 days ago |
 | [Software Developer Intern - Devops, Spring 2027](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | SOTI | Mississauga, ON, Canada | 7 days ago |
-| [Guidance, Navigation and Control Software Intern, Summer 2027](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) | Kepler Communications | Toronto, ON, Canada | 7 days ago |
-| [Guidance, Navigation and Control (GNC) Software Intern, Summer](https://go.vansh.nyc/28w) | Kepler Communications Inc. | Toronto, Canada | 7 days ago |
 
 ### Sources
 
@@ -170,14 +171,14 @@ _Updated Wednesday 30 December, 12:42 Toronto &middot; 11/13 sources healthy &mi
 | BenchSci \[lever\] | - | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 263 | ok |
 | Cohere \[ashby\] | 139 | ok |
-| Faire \[greenhouse\] | 69 | ok |
-| New-Grad-Positions \[tracker\] | 3484 | ok |
-| Summer2027-Internships \[tracker\] | 5826 | ok |
-| Tenstorrent \[greenhouse\] | 142 | ok |
+| Faire \[greenhouse\] | 70 | ok |
+| New-Grad-Positions \[tracker\] | 3466 | ok |
+| Summer2027-Internships \[tracker\] | 5833 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Wealthsimple \[ashby\] | 27 | ok |
+| Wealthsimple \[ashby\] | 28 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3174 | ok |
+| vansh-Summer2027 \[tracker\] | 3180 | ok |
 
 <!-- radar:listings:end -->
 
