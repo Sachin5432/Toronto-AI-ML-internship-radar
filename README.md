@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 31 December, 10:21 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Thursday 31 December, 16:53 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 12 AI/ML matches
 
@@ -51,10 +51,11 @@ _Updated Thursday 31 December, 10:21 Toronto &middot; 11/13 sources healthy &mid
 | [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | 5 days ago |
 | [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | 5 days ago |
 
-### Loose &middot; 105 to review
+### Loose &middot; 106 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Master Data Analyst Co-op, N/A](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) | Loblaw Companies | Toronto, ON, Canada | Yesterday |
 | [Applications Engineer Co-op, N/A](https://job-boards.greenhouse.io/sitimecorporation/jobs/4567390009) | SiTime | Ottawa, ON, Canada | Yesterday |
 | [Business Analyst Co-op Intern - Data and Change Management, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
 | [Business Analyst Co-op Intern - Data and Change Management, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196) | Bank of Montreal | Toronto, ON, Canada | 2 days ago |
@@ -168,16 +169,16 @@ _Updated Thursday 31 December, 10:21 Toronto &middot; 11/13 sources healthy &mid
 | Clio \[html\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.clio.com/about/careers/search/ |
 | Vector Institute \[html\] | 32 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | BenchSci \[lever\] | - | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 260 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 259 | ok |
 | Cohere \[ashby\] | 139 | ok |
 | Faire \[greenhouse\] | 70 | ok |
-| New-Grad-Positions \[tracker\] | 3448 | ok |
-| Summer2027-Internships \[tracker\] | 5805 | ok |
+| New-Grad-Positions \[tracker\] | 3450 | ok |
+| Summer2027-Internships \[tracker\] | 5816 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 28 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3184 | ok |
+| vansh-Summer2027 \[tracker\] | 3188 | ok |
 
 <!-- radar:listings:end -->
 
