@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 01 January, 06:15 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Friday 01 January, 13:55 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 12 AI/ML matches
 
@@ -51,7 +51,7 @@ _Updated Friday 01 January, 06:15 Toronto &middot; 11/13 sources healthy &middot
 | [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | 6 days ago |
 | [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | 6 days ago |
 
-### Loose &middot; 104 to review
+### Loose &middot; 94 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -149,16 +149,6 @@ _Updated Friday 01 January, 06:15 Toronto &middot; 11/13 sources healthy &middot
 | [Software Developer Intern, Summer 2027](https://autodesk.eightfold.ai/careers/job/1443153772173) | Autodesk | Toronto, ON, Canada | 7 days ago |
 | [Software Developer Intern, Summer](https://go.vansh.nyc/29H) | Autodesk | Toronto, Canada | 7 days ago |
 | [Product Management Intern - Manufacturing, Winter 2027](https://autodesk.eightfold.ai/careers/job/1443154162149) | Autodesk | Toronto, ON, Canada | 7 days ago |
-| [Research Analyst Co-op - Channel Performance, N/A](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Ipsos | Toronto, ON, Canada | 7 days ago |
-| [Digital Product and Delivery Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | IBM | Toronto, ON, Canada | 7 days ago |
-| [Data Services Developer Intern, Spring 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | IBM | Toronto, ON, Canada | 7 days ago |
-| [Microsoft Agentic AI Engineer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) | IBM | Toronto, ON, Canada | 7 days ago |
-| [Customer Experience Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) | IBM | Toronto, ON, Canada | 7 days ago |
-| [Data Services Consultant Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | IBM | Toronto, ON, Canada | 7 days ago |
-| [Federal Software Engineer Intern - Software Engineering, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | IBM | Ottawa, ON, Canada | 7 days ago |
-| [AI &amp; Automation Data Scientist Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | IBM | Toronto, ON, Canada | 7 days ago |
-| [Application Modernization Developer Intern, Summer 2027](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) | IBM | Montreal, QC, Canada, Toronto, ON, Canada | 7 days ago |
-| [Student – Information Technology/GIS Intern, Summer 2027](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | Township of Springwater | Minesing, ON, Canada | 7 days ago |
 
 ### Sources
 
@@ -170,13 +160,13 @@ _Updated Friday 01 January, 06:15 Toronto &middot; 11/13 sources healthy &middot
 | Canadian-Tech-Internships-2027 \[tracker\] | 259 | ok |
 | Cohere \[ashby\] | 139 | ok |
 | Faire \[greenhouse\] | 70 | ok |
-| New-Grad-Positions \[tracker\] | 3429 | ok |
-| Summer2027-Internships \[tracker\] | 5771 | ok |
+| New-Grad-Positions \[tracker\] | 3406 | ok |
+| Summer2027-Internships \[tracker\] | 5766 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 28 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3175 | ok |
+| vansh-Summer2027 \[tracker\] | 3176 | ok |
 
 <!-- radar:listings:end -->
 
