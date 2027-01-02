@@ -32,7 +32,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 02 January, 02:47 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
+_Updated Saturday 02 January, 10:24 Toronto &middot; 11/13 sources healthy &middot; last 7 days, newest first._
 
 ### Strict &middot; 12 AI/ML matches
 
@@ -51,7 +51,7 @@ _Updated Saturday 02 January, 02:47 Toronto &middot; 11/13 sources healthy &midd
 | [AI &amp; ML Intern, Winter 2027](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Trench Group | Scarborough, ON, Canada | 7 days ago |
 | [AI &amp; ML Intern, Winter](https://go.vansh.nyc/2aO) | Trench Group | Scarborough, Canada | 7 days ago |
 
-### Loose &middot; 78 to review
+### Loose &middot; 51 to review
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -106,33 +106,6 @@ _Updated Saturday 02 January, 02:47 Toronto &middot; 11/13 sources healthy &midd
 | [Agile Center of Excellence Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148) | Bank of Montreal | Toronto, ON, Canada | 6 days ago |
 | [Data Science Intern - Elevate, Summer 2027](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | Simon-Kucher | Toronto, ON, Canada | 7 days ago |
 | [Engineer Intern, N/A](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | Remote in Canada | 7 days ago |
-| [Data Science &amp; AI Intern, Quality, Winter](https://go.vansh.nyc/2at) | Alstom | St-Bruno-de-Montarville, Canada | 7 days ago |
-| [Software Development &amp; Digital Transformation Intern, Winter 2027](https://jobs.voith.com/job/Hawkesbury,-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) | Voith | Hawkesbury, ON, Canada | 7 days ago |
-| [Linear Photonics Software Engineer Intern, Summer 2027](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech) | MACOM | Hamilton Township, NJ | 7 days ago |
-| [Rig Automation Software Engineer Intern, Summer](https://go.vansh.nyc/2ap) | Precision Drilling Corporation | Nisku, Canada | 7 days ago |
-| [Software Engineering Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Software Engineering Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Software Engineer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Software Engineering Developer Intern, N/A](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Software Engineering Developer Intern, Summer](https://go.vansh.nyc/2aj) | Canadian National Railway | Canada | 7 days ago |
-| [Software Engineer Intern, Summer](https://go.vansh.nyc/2ak) | Canadian National Railway | Canada | 7 days ago |
-| [Onboard and Network Developer Intern, Summer](https://go.vansh.nyc/2al) | Canadian National Railway | Canada | 7 days ago |
-| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Engineering Advanced Technology Intern, N/A](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Environmental Data Analytics and Dashboards Intern, N/A](https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Energy Management Intern - Network Operations, N/A](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Market Analyst Automotive Intern, Summer 2027](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Advanced Technology Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Engineering Intern, N/A](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Energy Management Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Engineering Advanced Technology Intern - Advanced Technology Engineering, N/A](https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [Railcar Productivity Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) | Canadian National Railway | Canada | 7 days ago |
-| [GIS Analyst Co-op, Summer 2027](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | Toronto, ON, Canada | 7 days ago |
-| [Software Engineer Intern, Spring 2027](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | Lincoln Electric | Hamilton, ON, Canada | 7 days ago |
-| [Software Engineer Intern, Spring](https://go.vansh.nyc/2ah) | Lincoln Electric | Hamilton, Canada | 7 days ago |
 
 ### Sources
 
@@ -144,13 +117,13 @@ _Updated Saturday 02 January, 02:47 Toronto &middot; 11/13 sources healthy &midd
 | Canadian-Tech-Internships-2027 \[tracker\] | 258 | ok |
 | Cohere \[ashby\] | 139 | ok |
 | Faire \[greenhouse\] | 70 | ok |
-| New-Grad-Positions \[tracker\] | 3406 | ok |
-| Summer2027-Internships \[tracker\] | 5756 | ok |
+| New-Grad-Positions \[tracker\] | 3402 | ok |
+| Summer2027-Internships \[tracker\] | 5752 | ok |
 | Tenstorrent \[greenhouse\] | 140 | ok |
 | Waabi \[lever\] | 69 | ok |
 | Wealthsimple \[ashby\] | 28 | ok |
 | Xanadu \[html\] | 39 | ok |
-| vansh-Summer2027 \[tracker\] | 3179 | ok |
+| vansh-Summer2027 \[tracker\] | 3177 | ok |
 
 <!-- radar:listings:end -->
 
